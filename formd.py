@@ -1,6 +1,6 @@
 """Daily SEC Form D funding signals for ProspectVista.
 Reads EDGAR daily form indexes, keeps new Form D raises by US tech companies,
-and writes funding.json + funding.csv (last 60 days) for the Lead Engine sheet."""
+and writes funding.json + funding.csv (last 90 days) for the Lead Engine sheet."""
 import csv, json, os, re, sys, time, datetime as dt
 import urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 UA = os.environ.get("SEC_UA") or "ProspectVista Signals research kunalbag13@users.noreply.github.com"
 TECH = {"Computers", "Telecommunications", "Other Technology", "Business Services"}
 MIN_AMOUNT = 500_000
-KEEP_DAYS = 60
+KEEP_DAYS = int(os.environ.get("KEEP_DAYS", "90"))
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "5"))
 OUT_JSON, OUT_CSV, STATE = "funding.json", "funding.csv", "state.json"
 _last = [0.0]
@@ -16,7 +16,7 @@ LAST_ERR = [""]
 
 def get(url, tries=4):
     for i in range(tries):
-        wait = 0.15 - (time.time() - _last[0])
+        wait = 0.12 - (time.time() - _last[0])
         if wait > 0: time.sleep(wait)
         _last[0] = time.time()
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
