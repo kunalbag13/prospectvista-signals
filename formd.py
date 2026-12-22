@@ -5,13 +5,14 @@ import csv, json, os, re, sys, time, datetime as dt
 import urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 
-UA = os.environ.get("SEC_UA", "ProspectVista Signals kunalbag13@users.noreply.github.com")
+UA = os.environ.get("SEC_UA") or "ProspectVista Signals research kunalbag13@users.noreply.github.com"
 TECH = {"Computers", "Telecommunications", "Other Technology", "Business Services"}
 MIN_AMOUNT = 500_000
 KEEP_DAYS = 60
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "5"))
 OUT_JSON, OUT_CSV, STATE = "funding.json", "funding.csv", "state.json"
 _last = [0.0]
+LAST_ERR = [""]
 
 def get(url, tries=4):
     for i in range(tries):
@@ -23,11 +24,16 @@ def get(url, tries=4):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            if e.code == 404: return None
-            if e.code in (403, 429, 500, 502, 503): time.sleep(2 * (i + 1)); continue
+            if e.code == 404:
+                if "daily-index" in url: print("404", url)
+                return None
+            LAST_ERR[0] = f"HTTP {e.code}: {e.read()[:160]!r}"
+            if e.code in (403, 429, 500, 502, 503): time.sleep(3 * (i + 1)); continue
             raise
-        except Exception:
-            time.sleep(2 * (i + 1))
+        except Exception as e:
+            LAST_ERR[0] = repr(e)[:200]
+            time.sleep(3 * (i + 1))
+    print("fetch failed", url, LAST_ERR[0])
     return None
 
 def daily_index(day):
