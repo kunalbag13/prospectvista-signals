@@ -11,13 +11,12 @@ jobs:
     timeout-minutes: 40
     env:
       SEC_UA: ${{ secrets.SEC_UA }}
+      LOOKBACK_DAYS: "30"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check SEC access
-        run: curl -s -o /dev/null -w "SEC status %{http_code}\n" -A "$SEC_UA" https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261221.idx
       - run: python formd.py
       - run: |
           git config user.name "pv-signals-bot"
