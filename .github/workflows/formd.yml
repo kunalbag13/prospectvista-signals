@@ -5,13 +5,17 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     env:
       SEC_UA: ${{ secrets.SEC_UA }}
-      LOOKBACK_DAYS: "30"
+      LOOKBACK_DAYS: "95"
+      KEEP_DAYS: "90"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,4 +27,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add funding.json funding.csv state.json
           git diff --cached --quiet || git commit -m "Form D update $(date -u +%F)"
+          git pull --rebase -q origin main
           git push
