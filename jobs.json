@@ -1,7 +1,458 @@
 {
- "updated": "2026-12-22T20:24:51Z",
- "count": 80,
+ "updated": "2026-12-23T07:51:42Z",
+ "count": 109,
  "rows": [
+  {
+   "key": "clera",
+   "company": "CLERA",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive",
+    "VP of Sales",
+    "Sales Development Representative",
+    "Commercial Account Executive",
+    "Business Development Representative (BDR)",
+    "Senior Enterprise Account Executive",
+    "Head of Sales"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Chicago, IL, USA",
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=6ca6d315cd4373bd",
+    "https://www.indeed.com/viewjob?jk=bce321110d3848e5",
+    "https://www.indeed.com/viewjob?jk=a3ce439a09daa816",
+    "https://www.indeed.com/viewjob?jk=ee241a6615dc5438",
+    "https://www.indeed.com/viewjob?jk=87adb55ec0590fb2",
+    "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
+    "https://www.indeed.com/viewjob?jk=8370d0e7059db7fb",
+    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
+    "https://www.indeed.com/viewjob?jk=9984694eb86589ad"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 9
+  },
+  {
+   "key": "gitlabinc",
+   "company": "GitLab Inc",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "New Business Account Executive - West",
+    "Strategic Account Executive - Texas",
+    "New Business Account Executive - East"
+   ],
+   "locations": [
+    "Remote, USA",
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b1c99c2b0bf67f99",
+    "https://www.indeed.com/viewjob?jk=3d537cac085a6f29",
+    "https://www.indeed.com/viewjob?jk=a09a1b32487d1cbd",
+    "https://www.indeed.com/viewjob?jk=22dac345b621d626"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://about.gitlab.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Gitlab-Inc",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 4
+  },
+  {
+   "key": "profitsolv",
+   "company": "ProfitSolv",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive (Payments)",
+    "Account Executive (Cross-Sell)",
+    "Director of Sales"
+   ],
+   "locations": [
+    "West Palm Beach, FL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=a8609e86c05c2a1a",
+    "https://www.indeed.com/viewjob?jk=05c28a3be4bf5592",
+    "https://www.indeed.com/viewjob?jk=44dd6150ed1d1fa1"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Profitsolv",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
+   "key": "premiergloballinks",
+   "company": "Premier Global Links",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Mid-Market Account Executive \u2013 FinTech SaaS",
+    "Enterprise Account Executive \u2013 SaaS",
+    "Enterprise Account Executive \u2013 Data & Technology"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=42fea24e54b46b14",
+    "https://www.indeed.com/viewjob?jk=6bf1975026311fb7",
+    "https://www.indeed.com/viewjob?jk=a9ae22236469f186"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://premierglinks.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Premier-Global-Links",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
+   "key": "klaviyo",
+   "company": "Klaviyo",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Large Enterprise AE Manager, Hospitality - West",
+    "PIPELINE - Large Enterprise Account Executive, Hospitality"
+   ],
+   "locations": [
+    "Los Angeles, CA, USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=f0bba6a2e777dece",
+    "https://www.indeed.com/viewjob?jk=23aec77de1158169"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.klaviyo.com",
+   "indeed_company": "https://www.indeed.com/cmp/Klaviyo",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "gravyty",
+   "company": "Gravyty",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=bc25eae9035d4ccb"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Gravyty",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "networkcoverage",
+   "company": "Network Coverage",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=e0220ca02f0bc6d2"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.netcov.com",
+   "indeed_company": "https://www.indeed.com/cmp/Network-Coverage",
+   "employees": "201 to 500",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "evercommerce",
+   "company": "Evercommerce",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "EverPro - Hybrid Account Executive (SMB & Enterprise)(Remote, US)"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=e5b9366107a0fb85"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.evercommerce.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Evercommerce",
+   "employees": "11 to 50",
+   "industry": "Internet And Software",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "ramp",
+   "company": "Ramp",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive | Juno"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=29b52c59a91859f0"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Ramp-2",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "sibmidcollc",
+   "company": "SIB MIDCO LLC",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sr. Account Executive"
+   ],
+   "locations": [
+    "Atlanta, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=bcd134eb59d9cdfb"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "ringfreecommunications",
+   "company": "Ringfree Communications",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative (SDR) with Account Executive Career Path"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fac89195bdc4cb1e"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Ringfree-Communications",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "genesys",
+   "company": "Genesys",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Senior Account Executive, Enterprise"
+   ],
+   "locations": [
+    "CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b26fcd5740ff1665"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.genesys.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Genesys-2",
+   "employees": "5,001 to 10,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "flosum",
+   "company": "Flosum",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Mid-Market Account Executive- US"
+   ],
+   "locations": [
+    "San Ramon, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fbf2d26190fcf21a"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.flosum.com",
+   "indeed_company": "https://www.indeed.com/cmp/Flosum",
+   "employees": "2 to 10",
+   "industry": "Consulting And Business Services",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "navigate360",
+   "company": "Navigate360",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Richfield, OH, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=9d52ea452c2af773"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Navigate360",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "calero",
+   "company": "Calero",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=47f0a6be2cdb10f1"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.calero.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Calero-4",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "ambsportsentertainment",
+   "company": "AMB Sports + Entertainment",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Account Executive, Member Services - Atlanta City FC"
+   ],
+   "locations": [
+    "Atlanta, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=aa463fb0c6300a66"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.blankfamilyofbusinesses.com",
+   "indeed_company": "https://www.indeed.com/cmp/Amb-Sports-Entertainment",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "savannahghostpirates",
+   "company": "Savannah Ghost Pirates",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Vice President of Sales"
+   ],
+   "locations": [
+    "Savannah, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=6ae82919b96027f4"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Savannah-Ghost-Pirates",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "operationary",
+   "company": "Operationary",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Founding Account Executive - Digital/AI Health Startup"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d02cbc2e84acaad2"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Operationary",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "mrisoftware",
+   "company": "MRI Software",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Director of Sales Training"
+   ],
+   "locations": [
+    "Cleveland, OH, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=6af0c0aee2ae217c"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.mrisoftware.com",
+   "indeed_company": "https://www.indeed.com/cmp/MRI-Software",
+   "employees": "1,001 to 5,000",
+   "industry": "Consulting And Business Services",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
   {
    "key": "fullsteamllc",
    "company": "FullSteam LLC",
@@ -29,7 +480,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 4
   },
   {
@@ -39,16 +490,19 @@
    "roles": [
     "Account Executive, Rentals SaaS",
     "Account Executive, Limo Anywhere",
-    "Account Executive, Golf SaaS"
+    "Account Executive, Golf SaaS",
+    "Sales Development Representative, Wine"
    ],
    "locations": [
     "Remote, USA",
-    "CA, USA"
+    "CA, USA",
+    "Buckhead, GA, USA"
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=a4d7c841555cc316",
     "https://www.indeed.com/viewjob?jk=04db3b9f5849df51",
-    "https://www.indeed.com/viewjob?jk=829222d2247196c0"
+    "https://www.indeed.com/viewjob?jk=829222d2247196c0",
+    "https://www.indeed.com/viewjob?jk=6d0cc73418a29095"
    ],
    "latest": "2026-12-22",
    "website": "",
@@ -56,8 +510,8 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 3
+   "last_seen": "2026-12-23",
+   "count": 4
   },
   {
    "key": "thekpmgroup",
@@ -84,7 +538,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 3
   },
   {
@@ -111,7 +565,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 3
   },
   {
@@ -136,32 +590,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 2
-  },
-  {
-   "key": "gitlabinc",
-   "company": "GitLab Inc",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "New Business Account Executive - West",
-    "Strategic Account Executive - Texas"
-   ],
-   "locations": [
-    "Remote, USA",
-    "Dallas, TX, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=b1c99c2b0bf67f99",
-    "https://www.indeed.com/viewjob?jk=3d537cac085a6f29"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://about.gitlab.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Gitlab-Inc",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -185,7 +614,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -209,7 +638,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -233,7 +662,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -257,7 +686,7 @@
    "employees": "",
    "industry": "Health Care",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -281,7 +710,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -305,7 +734,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -329,7 +758,177 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "getwhys",
+   "company": "Get Whys",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Portland, OR, USA",
+    "Bozeman, MT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=70a1a112dafbaaa4",
+    "https://www.indeed.com/viewjob?jk=dba37804b7a0f9ba"
+   ],
+   "latest": "2026-12-22",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "klir",
+   "company": "KLIR",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Enterprise Account Executive - US",
+    "Mid-Market Account Executive - US"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=913ce8276220f45c",
+    "https://www.indeed.com/viewjob?jk=36ee26e088f06aa9"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.klir.io",
+   "indeed_company": "https://www.indeed.com/cmp/Klir",
+   "employees": "11 to 50",
+   "industry": "Internet And Software",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "verizon",
+   "company": "Verizon",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Business Sales Account Executive"
+   ],
+   "locations": [
+    "Wallingford, CT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c",
+    "https://www.indeed.com/viewjob?jk=062a99afb6614f69"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://mycareer.verizon.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Verizon",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "servicenow",
+   "company": "ServiceNow",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Sr Enterprise Account Executive - Manufacturing - OHIO",
+    "Sr CRM Account Executive"
+   ],
+   "locations": [
+    "Columbus, OH, USA",
+    "Chicago, IL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=7fb57421f46d3672",
+    "https://www.indeed.com/viewjob?jk=de353421c084aa35"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.servicenow.com",
+   "indeed_company": "https://www.indeed.com/cmp/Servicenow",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "rjyoung",
+   "company": "RJ Young",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Knoxville, TN, USA",
+    "Bowling Green, KY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=2be3ed34d6f8d511",
+    "https://www.indeed.com/viewjob?jk=9e419c9d386a907a"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.rjyoung.com",
+   "indeed_company": "https://www.indeed.com/cmp/Rj-Young",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "gartner",
+   "company": "Gartner",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive, LE, GTS",
+    "Account Executive, Large Enterprise, Marketing"
+   ],
+   "locations": [
+    "Stamford, CT, USA",
+    "IL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b7dabecc1e47b9b7",
+    "https://www.indeed.com/viewjob?jk=1304dcaefcc86da9"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://jobs.gartner.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Gartner",
+   "employees": "10,000+",
+   "industry": "Consulting And Business Services",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "gong",
+   "company": "Gong",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Commercial Account Executive",
+    "Mid-Market Account Executive"
+   ],
+   "locations": [
+    "Chicago, IL, USA",
+    "Salt Lake City, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d03e77a45fc3ddf3",
+    "https://www.indeed.com/viewjob?jk=4261b8fede747727"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.gong.io",
+   "indeed_company": "https://www.indeed.com/cmp/Gong-7",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -351,7 +950,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -373,29 +972,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "getwhys",
-   "company": "Get Whys",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Enterprise Account Executive"
-   ],
-   "locations": [
-    "Portland, OR, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=70a1a112dafbaaa4"
-   ],
-   "latest": "2026-12-22",
-   "website": "",
-   "indeed_company": "",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -417,29 +994,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "klir",
-   "company": "KLIR",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Enterprise Account Executive - US"
-   ],
-   "locations": [
-    "Remote, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=913ce8276220f45c"
-   ],
-   "latest": "2026-12-22",
-   "website": "http://www.klir.io",
-   "indeed_company": "https://www.indeed.com/cmp/Klir",
-   "employees": "11 to 50",
-   "industry": "Internet And Software",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -461,29 +1016,7 @@
    "employees": "Decline to state",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "profitsolv",
-   "company": "ProfitSolv",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive (Payments)"
-   ],
-   "locations": [
-    "West Palm Beach, FL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=a8609e86c05c2a1a"
-   ],
-   "latest": "2026-12-22",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Profitsolv",
-   "employees": "",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -505,7 +1038,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -527,7 +1060,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -549,7 +1082,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -571,7 +1104,7 @@
    "employees": "501 to 1,000",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -593,7 +1126,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -615,7 +1148,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -637,7 +1170,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -659,51 +1192,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "verizon",
-   "company": "Verizon",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Business Sales Account Executive"
-   ],
-   "locations": [
-    "Wallingford, CT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://mycareer.verizon.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Verizon",
-   "employees": "10,000+",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "servicenow",
-   "company": "ServiceNow",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Sr Enterprise Account Executive - Manufacturing - OHIO"
-   ],
-   "locations": [
-    "Columbus, OH, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=7fb57421f46d3672"
-   ],
-   "latest": "2026-12-22",
-   "website": "http://www.servicenow.com",
-   "indeed_company": "https://www.indeed.com/cmp/Servicenow",
-   "employees": "10,000+",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -725,7 +1214,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -747,29 +1236,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "rjyoung",
-   "company": "RJ Young",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Sales Development Representative"
-   ],
-   "locations": [
-    "Knoxville, TN, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=2be3ed34d6f8d511"
-   ],
-   "latest": "2026-12-22",
-   "website": "http://www.rjyoung.com",
-   "indeed_company": "https://www.indeed.com/cmp/Rj-Young",
-   "employees": "501 to 1,000",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -791,7 +1258,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -813,7 +1280,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -835,29 +1302,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "gartner",
-   "company": "Gartner",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive, LE, GTS"
-   ],
-   "locations": [
-    "Stamford, CT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=b7dabecc1e47b9b7"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://jobs.gartner.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Gartner",
-   "employees": "10,000+",
-   "industry": "Consulting And Business Services",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -879,7 +1324,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -901,44 +1346,294 @@
    "employees": "2 to 10",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
-   "key": "clera",
-   "company": "CLERA",
-   "first_seen": "2026-12-22",
+   "key": "fieldflowservice",
+   "company": "FieldFlow Service",
+   "first_seen": "2026-12-23",
    "roles": [
-    "Account Executive",
-    "VP of Sales",
-    "Sales Development Representative",
-    "Commercial Account Executive",
-    "Business Development Representative (BDR)",
-    "Senior Enterprise Account Executive",
-    "Head of Sales"
+    "B2B Software Account Executive"
    ],
    "locations": [
-    "San Francisco, CA, USA",
-    "Chicago, IL, USA",
-    "USA"
+    "Remote, USA"
    ],
    "jobs": [
-    "https://www.indeed.com/viewjob?jk=6ca6d315cd4373bd",
-    "https://www.indeed.com/viewjob?jk=bce321110d3848e5",
-    "https://www.indeed.com/viewjob?jk=a3ce439a09daa816",
-    "https://www.indeed.com/viewjob?jk=ee241a6615dc5438",
-    "https://www.indeed.com/viewjob?jk=87adb55ec0590fb2",
-    "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
-    "https://www.indeed.com/viewjob?jk=8370d0e7059db7fb"
+    "https://www.indeed.com/viewjob?jk=68897b90092d5387"
    ],
-   "latest": "2026-12-21",
+   "latest": "2026-12-22",
    "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "indeed_company": "",
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 7
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "turnitinllc",
+   "company": "Turnitin, Llc",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Account Executive - Secondary Ed. Eastern or Central Timezone (USA Remote)"
+   ],
+   "locations": [
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=228ed436001142c9"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.turnitin.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Turnitin,-LLC",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "motus",
+   "company": "Motus",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=011649851b71c637"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.motus.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Motus-8",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "okta",
+   "company": "Okta",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Strategic Account Executive"
+   ],
+   "locations": [
+    "Boston, MA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fd044036e35d64e6"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.okta.com",
+   "indeed_company": "https://www.indeed.com/cmp/Okta",
+   "employees": "5,001 to 10,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "talkdesk",
+   "company": "Talkdesk",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive, Public Sector"
+   ],
+   "locations": [
+    "San Francisco, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=9eeaafc822d134b3"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.talkdesk.com",
+   "indeed_company": "https://www.indeed.com/cmp/Talkdesk",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "precisely",
+   "company": "Precisely",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive, CX Solutions"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=063e2e9aec7a4f58"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.precisely.com",
+   "indeed_company": "https://www.indeed.com/cmp/Precisely-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "patsnap",
+   "company": "Patsnap",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative (Life Science Graduates)"
+   ],
+   "locations": [
+    "San Diego, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=17eed38bb730e8c5"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.patsnap.com",
+   "indeed_company": "https://www.indeed.com/cmp/Patsnap",
+   "employees": "501 to 1,000",
+   "industry": "Internet And Software",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "foley",
+   "company": "Foley",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Boston, MA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=96f83b8218deb549"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.foleyservices.com",
+   "indeed_company": "https://www.indeed.com/cmp/Foley-5",
+   "employees": "201 to 500",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "transfixio",
+   "company": "Transfix.io",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Sales Director"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=da4ceaeadcd4cf92"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.transfix.io",
+   "indeed_company": "https://www.indeed.com/cmp/Transfix.io",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "checkpointsoftwaretechnologies",
+   "company": "Check Point Software Technologies",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=621fb4255afd8a01"
+   ],
+   "latest": "2026-12-22",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Check-Point-Software-Technologies-2",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "braze",
+   "company": "Braze",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Director, Emerging Enterprise"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0078c639c963ce0f"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.braze.com",
+   "indeed_company": "https://www.indeed.com/cmp/Braze",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "iqlancesolutionsllciqdigital",
+   "company": "iQlance Solutions LLC (iQDigital )",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Business Development Representative (Outbound Sales)"
+   ],
+   "locations": [
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=a3ebb104ca19ff67"
+   ],
+   "latest": "2026-12-22",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "logically",
+   "company": "Logically",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative (Remote)"
+   ],
+   "locations": [
+    "Dublin, OH, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=72c6779e9b052e11"
+   ],
+   "latest": "2026-12-22",
+   "website": "http://www.logically.co.uk",
+   "indeed_company": "https://www.indeed.com/cmp/Logically",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
   },
   {
    "key": "asana",
@@ -951,12 +1646,14 @@
    ],
    "locations": [
     "Remote, USA",
-    "New York, NY, USA"
+    "New York, NY, USA",
+    "Chicago, IL, USA"
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=6d4bdf29baa500b7",
     "https://www.indeed.com/viewjob?jk=bead9bc41915af31",
-    "https://www.indeed.com/viewjob?jk=ebe3effed21af0be"
+    "https://www.indeed.com/viewjob?jk=ebe3effed21af0be",
+    "https://www.indeed.com/viewjob?jk=5fe96a04ea440304"
    ],
    "latest": "2026-12-21",
    "website": "https://asana.com/jobs",
@@ -964,32 +1661,8 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
-   "count": 3
-  },
-  {
-   "key": "premiergloballinks",
-   "company": "Premier Global Links",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Mid-Market Account Executive \u2013 FinTech SaaS",
-    "Enterprise Account Executive \u2013 SaaS"
-   ],
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=42fea24e54b46b14",
-    "https://www.indeed.com/viewjob?jk=6bf1975026311fb7"
-   ],
-   "latest": "2026-12-21",
-   "website": "https://premierglinks.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Premier-Global-Links",
-   "employees": "11 to 50",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 2
+   "last_seen": "2026-12-23",
+   "count": 4
   },
   {
    "key": "glueup",
@@ -1012,7 +1685,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -1036,7 +1709,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -1064,6 +1737,30 @@
    "count": 2
   },
   {
+   "key": "alphasense",
+   "company": "AlphaSense",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Associate Account Executive, Strategics"
+   ],
+   "locations": [
+    "New York, NY, USA",
+    "Newark, NJ, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=999e82af17c1d650",
+    "https://www.indeed.com/viewjob?jk=9034440e858be8d6"
+   ],
+   "latest": "2026-12-21",
+   "website": "https://www.alpha-sense.com",
+   "indeed_company": "https://www.indeed.com/cmp/Alphasense",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
    "key": "brytbazaar",
    "company": "BRYT BAZAAR",
    "first_seen": "2026-12-22",
@@ -1082,7 +1779,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1104,29 +1801,7 @@
    "employees": "201 to 500",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "alphasense",
-   "company": "AlphaSense",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Associate Account Executive, Strategics"
-   ],
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=999e82af17c1d650"
-   ],
-   "latest": "2026-12-21",
-   "website": "https://www.alpha-sense.com",
-   "indeed_company": "https://www.indeed.com/cmp/Alphasense",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1148,7 +1823,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1170,29 +1845,7 @@
    "employees": "5,001 to 10,000",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-22",
-   "count": 1
-  },
-  {
-   "key": "gong",
-   "company": "Gong",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Commercial Account Executive"
-   ],
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d03e77a45fc3ddf3"
-   ],
-   "latest": "2026-12-21",
-   "website": "https://www.gong.io",
-   "indeed_company": "https://www.indeed.com/cmp/Gong-7",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1214,7 +1867,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1236,7 +1889,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1258,7 +1911,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1280,7 +1933,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1302,7 +1955,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1324,7 +1977,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1346,7 +1999,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1368,7 +2021,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1390,7 +2043,7 @@
    "employees": "51 to 200",
    "industry": "Computers And Electronics",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1412,7 +2065,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1434,7 +2087,7 @@
    "employees": "51 to 200",
    "industry": "Media News And Publishing",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1456,7 +2109,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1478,7 +2131,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1522,7 +2175,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1544,7 +2197,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1566,7 +2219,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1588,7 +2241,7 @@
    "employees": "Decline to state",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1610,7 +2263,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1632,7 +2285,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1654,7 +2307,7 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1676,7 +2329,7 @@
    "employees": "1,001 to 5,000",
    "industry": "Aerospace And Defense",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1698,7 +2351,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1720,7 +2373,29 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "firemon",
+   "company": "FireMon",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Associate Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=36fc4c04093d05dc"
+   ],
+   "latest": "2026-12-21",
+   "website": "https://www.firemon.com",
+   "indeed_company": "https://www.indeed.com/cmp/Firemon",
+   "employees": "201 to 500",
+   "industry": "Internet And Software",
+   "remote": false,
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
@@ -1750,7 +2425,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 4
   },
   {
@@ -1774,7 +2449,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 2
   },
   {
@@ -1818,7 +2493,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "count": 1
   },
   {
