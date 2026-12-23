@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T07:51:42Z",
- "count": 109,
+ "updated": "2026-12-23T19:43:05Z",
+ "count": 125,
  "rows": [
   {
    "key": "clera",
@@ -121,6 +121,34 @@
    "count": 3
   },
   {
+   "key": "gartner",
+   "company": "Gartner",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive, LE, GTS",
+    "Account Executive, Large Enterprise, Marketing",
+    "Account Executive, Sales, LE"
+   ],
+   "locations": [
+    "Stamford, CT, USA",
+    "IL, USA",
+    "AZ, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b7dabecc1e47b9b7",
+    "https://www.indeed.com/viewjob?jk=1304dcaefcc86da9",
+    "https://www.indeed.com/viewjob?jk=d5c3c7ff6801612f"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://jobs.gartner.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Gartner",
+   "employees": "10,000+",
+   "industry": "Consulting And Business Services",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
    "key": "klaviyo",
    "company": "Klaviyo",
    "first_seen": "2026-12-23",
@@ -142,6 +170,79 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "operationary",
+   "company": "Operationary",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Founding Account Executive - Digital/AI Health Startup"
+   ],
+   "locations": [
+    "USA",
+    "Manhattan, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d02cbc2e84acaad2",
+    "https://www.indeed.com/viewjob?jk=597cbd74973f9098"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Operationary",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "salesforce",
+   "company": "Salesforce",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Strategic Account Executive",
+    "Enterprise Account Executive - Listen Labs"
+   ],
+   "locations": [
+    "Austin, TX, USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d5cdf22ac95ac6bd",
+    "https://www.indeed.com/viewjob?jk=287524e3147aed89"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Salesforce",
+   "employees": "Decline to state",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "asterasoftware",
+   "company": "Astera Software",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Business Development Representative \u2014 Enterprise AI",
+    "Business Development Representative | Entry Level"
+   ],
+   "locations": [
+    "Richardson, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b94fa9c76b525ca9",
+    "https://www.indeed.com/viewjob?jk=0b1787bdd92f7131"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.astera.com",
+   "indeed_company": "https://www.indeed.com/cmp/Astera-Software",
+   "employees": "11 to 50",
+   "industry": "Internet And Software",
+   "remote": false,
    "last_seen": "2026-12-23",
    "count": 2
   },
@@ -410,28 +511,6 @@
    "count": 1
   },
   {
-   "key": "operationary",
-   "company": "Operationary",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Founding Account Executive - Digital/AI Health Startup"
-   ],
-   "locations": [
-    "USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d02cbc2e84acaad2"
-   ],
-   "latest": "2026-12-23",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Operationary",
-   "employees": "",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-23",
-   "count": 1
-  },
-  {
    "key": "mrisoftware",
    "company": "MRI Software",
    "first_seen": "2026-12-23",
@@ -452,6 +531,366 @@
    "remote": false,
    "last_seen": "2026-12-23",
    "count": 1
+  },
+  {
+   "key": "kami",
+   "company": "KAMI",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fecdeacf4791d31c"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.kamiapp.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Kami",
+   "employees": "201 to 500",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "emporic",
+   "company": "Emporic",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Founding Account Executive"
+   ],
+   "locations": [
+    "Houston, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=7baa886709af2790"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "yoodliairoleplays",
+   "company": "Yoodli AI Roleplays",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Account Executive (Enterprise)"
+   ],
+   "locations": [
+    "Seattle, WA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=34ab6fa0590f9f7c"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Yoodli-Ai-Roleplays",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "abcfitness",
+   "company": "ABC Fitness",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Senior Account Executive"
+   ],
+   "locations": [
+    "Denver, CO, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=dbbf6c4e7ded1a51"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/ABC-Fitness",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "everbridge",
+   "company": "Everbridge",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fcbae5a8267fb0e5"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.everbridge.com/company/careers/",
+   "indeed_company": "https://www.indeed.com/cmp/Everbridge",
+   "employees": "201 to 500",
+   "industry": "Internet And Software",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "1mde",
+   "company": "1MDE",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "B2B Sales Representative / Account Executive (In-Office, NYC)"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0ec655179552c5e6"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/1mde",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "intenthq",
+   "company": "Intent HQ",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d7f7293bcd7c2a5c"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.intenthq.com",
+   "indeed_company": "https://www.indeed.com/cmp/Intent-Hq",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "agicap",
+   "company": "AGICAP",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative - Finance & Treasury - US Market"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=e0fa5be36032acc8"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://agicap.com/de/",
+   "indeed_company": "https://www.indeed.com/cmp/Agicap-9",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "neogov",
+   "company": "NEOGOV",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "AE Regional Sales Representative"
+   ],
+   "locations": [
+    "Draper, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=65dfa5c3f6c6bc54"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.neogov.com",
+   "indeed_company": "https://www.indeed.com/cmp/Neogov",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "hearth",
+   "company": "Hearth",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Inbound Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=e6a75f2609571a75"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://www.gethearth.com",
+   "indeed_company": "https://www.indeed.com/cmp/Hearth-95fddac4",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "dealsclosed",
+   "company": "DealsClosed",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Remote Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=2961172a557de85d"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "bamboohr",
+   "company": "BambooHR",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Draper, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d7a8c35baa6d4b12"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.bamboohr.com",
+   "indeed_company": "https://www.indeed.com/cmp/Bamboohr",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "hikemedical",
+   "company": "Hike Medical",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=f581d5d7c2b107e8"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Hike-Medical",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "akuvo",
+   "company": "AKUVO",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "VP, Sales"
+   ],
+   "locations": [
+    "Malvern, PA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=16812688129de055"
+   ],
+   "latest": "2026-12-23",
+   "website": "https://akuvo.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Akuvo",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "esoftvietnam",
+   "company": "Esoft Vietnam",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c6aed603dbfbf0f5"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Esoft-Vietnam",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 1
+  },
+  {
+   "key": "xtminternational",
+   "company": "XTM International",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "MD, USA",
+    "NC, USA",
+    "PA, USA",
+    "New York, NY, USA",
+    "New England, ND, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c0f4589c26634fa8",
+    "https://www.indeed.com/viewjob?jk=6a48df323e78af7e",
+    "https://www.indeed.com/viewjob?jk=21c65b7c5b97fa87",
+    "https://www.indeed.com/viewjob?jk=f307daffbcd5c103",
+    "https://www.indeed.com/viewjob?jk=1ff54516f1ea9020"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://xtm.cloud/",
+   "indeed_company": "https://www.indeed.com/cmp/Xtm-International-1",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 5
   },
   {
    "key": "fullsteamllc",
@@ -569,6 +1008,83 @@
    "count": 3
   },
   {
+   "key": "reliaquest",
+   "company": "ReliaQuest",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Los Angeles, CA, USA",
+    "Philadelphia, PA, USA",
+    "Jersey City, NJ, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=4eea6fd391203492",
+    "https://www.indeed.com/viewjob?jk=f96cda064dd308df",
+    "https://www.indeed.com/viewjob?jk=f3509ad63c69a727"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.reliaquest.com",
+   "indeed_company": "https://www.indeed.com/cmp/Reliaquest",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
+   "key": "getwhys",
+   "company": "Get Whys",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Portland, OR, USA",
+    "Bozeman, MT, USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=70a1a112dafbaaa4",
+    "https://www.indeed.com/viewjob?jk=dba37804b7a0f9ba",
+    "https://www.indeed.com/viewjob?jk=a8ac90c64bc0a7a1"
+   ],
+   "latest": "2026-12-22",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
+   "key": "verizon",
+   "company": "Verizon",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Business Sales Account Executive"
+   ],
+   "locations": [
+    "Wallingford, CT, USA",
+    "Charlotte, NC, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c",
+    "https://www.indeed.com/viewjob?jk=062a99afb6614f69",
+    "https://www.indeed.com/viewjob?jk=3a3354c5c34e6c10"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://mycareer.verizon.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Verizon",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
    "key": "cisco",
    "company": "Cisco",
    "first_seen": "2026-12-22",
@@ -588,30 +1104,6 @@
    "website": "http://www.cisco.com",
    "indeed_company": "https://www.indeed.com/cmp/Cisco",
    "employees": "10,000+",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
-   "key": "reliaquest",
-   "company": "ReliaQuest",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive"
-   ],
-   "locations": [
-    "Los Angeles, CA, USA",
-    "Philadelphia, PA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=4eea6fd391203492",
-    "https://www.indeed.com/viewjob?jk=f96cda064dd308df"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://www.reliaquest.com",
-   "indeed_company": "https://www.indeed.com/cmp/Reliaquest",
-   "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-23",
@@ -638,30 +1130,6 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
-   "key": "xtminternational",
-   "company": "XTM International",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive"
-   ],
-   "locations": [
-    "MD, USA",
-    "NC, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=c0f4589c26634fa8",
-    "https://www.indeed.com/viewjob?jk=6a48df323e78af7e"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://xtm.cloud/",
-   "indeed_company": "https://www.indeed.com/cmp/Xtm-International-1",
-   "employees": "",
-   "industry": "",
-   "remote": true,
    "last_seen": "2026-12-23",
    "count": 2
   },
@@ -762,30 +1230,6 @@
    "count": 2
   },
   {
-   "key": "getwhys",
-   "company": "Get Whys",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Enterprise Account Executive"
-   ],
-   "locations": [
-    "Portland, OR, USA",
-    "Bozeman, MT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=70a1a112dafbaaa4",
-    "https://www.indeed.com/viewjob?jk=dba37804b7a0f9ba"
-   ],
-   "latest": "2026-12-22",
-   "website": "",
-   "indeed_company": "",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
    "key": "klir",
    "company": "KLIR",
    "first_seen": "2026-12-22",
@@ -805,29 +1249,6 @@
    "indeed_company": "https://www.indeed.com/cmp/Klir",
    "employees": "11 to 50",
    "industry": "Internet And Software",
-   "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
-   "key": "verizon",
-   "company": "Verizon",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Business Sales Account Executive"
-   ],
-   "locations": [
-    "Wallingford, CT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c",
-    "https://www.indeed.com/viewjob?jk=062a99afb6614f69"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://mycareer.verizon.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Verizon",
-   "employees": "10,000+",
-   "industry": "",
    "remote": false,
    "last_seen": "2026-12-23",
    "count": 2
@@ -882,31 +1303,6 @@
    "count": 2
   },
   {
-   "key": "gartner",
-   "company": "Gartner",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive, LE, GTS",
-    "Account Executive, Large Enterprise, Marketing"
-   ],
-   "locations": [
-    "Stamford, CT, USA",
-    "IL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=b7dabecc1e47b9b7",
-    "https://www.indeed.com/viewjob?jk=1304dcaefcc86da9"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://jobs.gartner.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Gartner",
-   "employees": "10,000+",
-   "industry": "Consulting And Business Services",
-   "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
    "key": "gong",
    "company": "Gong",
    "first_seen": "2026-12-22",
@@ -926,6 +1322,30 @@
    "website": "https://www.gong.io",
    "indeed_company": "https://www.indeed.com/cmp/Gong-7",
    "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-23",
+   "count": 2
+  },
+  {
+   "key": "dreams2realityrecruitment",
+   "company": "Dreams 2 Reality Recruitment",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Sales: Enterprise Account Executive"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Austin, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=232c1d86acbe2faa",
+    "https://www.indeed.com/viewjob?jk=3dcf6820ce36f810"
+   ],
+   "latest": "2026-12-22",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-23",
@@ -994,28 +1414,6 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-23",
-   "count": 1
-  },
-  {
-   "key": "salesforce",
-   "company": "Salesforce",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Strategic Account Executive"
-   ],
-   "locations": [
-    "Austin, TX, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d5cdf22ac95ac6bd"
-   ],
-   "latest": "2026-12-22",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Salesforce",
-   "employees": "Decline to state",
-   "industry": "",
-   "remote": false,
    "last_seen": "2026-12-23",
    "count": 1
   },
@@ -1124,28 +1522,6 @@
    "website": "https://www.visiolab.io/",
    "indeed_company": "https://www.indeed.com/cmp/Visiolab-2",
    "employees": "11 to 50",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 1
-  },
-  {
-   "key": "dreams2realityrecruitment",
-   "company": "Dreams 2 Reality Recruitment",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Sales: Enterprise Account Executive"
-   ],
-   "locations": [
-    "San Francisco, CA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=232c1d86acbe2faa"
-   ],
-   "latest": "2026-12-22",
-   "website": "",
-   "indeed_company": "",
-   "employees": "",
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-23",
@@ -1665,6 +2041,32 @@
    "count": 4
   },
   {
+   "key": "onetrust",
+   "company": "OneTrust",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Enterprise Account Executive, New Logo"
+   ],
+   "locations": [
+    "Washington, DC, USA",
+    "Seattle, WA, USA",
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0c1f3e128b45033c",
+    "https://www.indeed.com/viewjob?jk=1c48919cf687c1d5",
+    "https://www.indeed.com/viewjob?jk=27d6f6d3ca4c55b9"
+   ],
+   "latest": "2026-12-21",
+   "website": "https://www.onetrust.com",
+   "indeed_company": "https://www.indeed.com/cmp/Onetrust-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-23",
+   "count": 3
+  },
+  {
    "key": "glueup",
    "company": "Glue Up",
    "first_seen": "2026-12-22",
@@ -1685,30 +2087,6 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-23",
-   "count": 2
-  },
-  {
-   "key": "onetrust",
-   "company": "OneTrust",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Enterprise Account Executive, New Logo"
-   ],
-   "locations": [
-    "Washington, DC, USA",
-    "Seattle, WA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=0c1f3e128b45033c",
-    "https://www.indeed.com/viewjob?jk=1c48919cf687c1d5"
-   ],
-   "latest": "2026-12-21",
-   "website": "https://www.onetrust.com",
-   "indeed_company": "https://www.indeed.com/cmp/Onetrust-1",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
    "last_seen": "2026-12-23",
    "count": 2
   },
