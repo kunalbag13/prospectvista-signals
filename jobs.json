@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T07:53:12Z",
- "count": 151,
+ "updated": "2026-12-24T19:40:49Z",
+ "count": 154,
  "rows": [
   {
    "key": "clera",
@@ -23,7 +23,6 @@
     "New York, NY, USA"
    ],
    "jobs": [
-    "https://www.indeed.com/viewjob?jk=a3ce439a09daa816",
     "https://www.indeed.com/viewjob?jk=ee241a6615dc5438",
     "https://www.indeed.com/viewjob?jk=87adb55ec0590fb2",
     "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
@@ -32,7 +31,8 @@
     "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
     "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
     "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
-    "https://www.indeed.com/viewjob?jk=949eef813f8398b6"
+    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
+    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d"
    ],
    "latest": "2026-12-24",
    "website": "",
@@ -72,6 +72,104 @@
    "remote": true,
    "last_seen": "2026-12-24",
    "count": 5
+  },
+  {
+   "key": "front",
+   "company": "FRONT",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Mid-Market Account Executive"
+   ],
+   "locations": [
+    "Chicago, IL, USA",
+    "San Francisco, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=ead79f319edd11d1",
+    "https://www.indeed.com/viewjob?jk=5951d053381853f4"
+   ],
+   "latest": "2026-12-24",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Front-4",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 2
+  },
+  {
+   "key": "meltwater",
+   "company": "Meltwater",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Account Executive II",
+    "Account Executive"
+   ],
+   "locations": [
+    "New York, NY, USA",
+    "Washington, DC, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d506c78cf9bfa9e1",
+    "https://www.indeed.com/viewjob?jk=9336e67f966e08cc"
+   ],
+   "latest": "2026-12-24",
+   "website": "https://www.meltwater.com/about/careers/",
+   "indeed_company": "https://www.indeed.com/cmp/Meltwater",
+   "employees": "1,001 to 5,000",
+   "industry": "Internet And Software",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 2
+  },
+  {
+   "key": "ringfreecommunications",
+   "company": "Ringfree Communications",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Sales Development Representative (SDR) with Account Executive Career Path",
+    "Full-Stack Account Executive (B2B VoIP / SaaS)"
+   ],
+   "locations": [
+    "Remote, USA",
+    "Woodstock, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fac89195bdc4cb1e",
+    "https://www.indeed.com/viewjob?jk=f28d13f7d9de37b7"
+   ],
+   "latest": "2026-12-24",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Ringfree-Communications",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-24",
+   "count": 2
+  },
+  {
+   "key": "precisely",
+   "company": "Precisely",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive, CX Solutions",
+    "Enterprise Account Executive, Insurance & Healthcare CX"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=063e2e9aec7a4f58",
+    "https://www.indeed.com/viewjob?jk=5beaba985810f90d"
+   ],
+   "latest": "2026-12-24",
+   "website": "http://www.precisely.com",
+   "indeed_company": "https://www.indeed.com/cmp/Precisely-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-24",
+   "count": 2
   },
   {
    "key": "glofox",
@@ -184,50 +282,6 @@
    "count": 1
   },
   {
-   "key": "front",
-   "company": "FRONT",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Mid-Market Account Executive"
-   ],
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=ead79f319edd11d1"
-   ],
-   "latest": "2026-12-24",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Front-4",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
-   "key": "meltwater",
-   "company": "Meltwater",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Account Executive II"
-   ],
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d506c78cf9bfa9e1"
-   ],
-   "latest": "2026-12-24",
-   "website": "https://www.meltwater.com/about/careers/",
-   "indeed_company": "https://www.indeed.com/cmp/Meltwater",
-   "employees": "1,001 to 5,000",
-   "industry": "Internet And Software",
-   "remote": false,
-   "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
    "key": "frontapp",
    "company": "Frontapp",
    "first_seen": "2026-12-24",
@@ -310,6 +364,50 @@
    "website": "http://www.broadridge.com",
    "indeed_company": "https://www.indeed.com/cmp/Broadridge-f222f83e",
    "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 1
+  },
+  {
+   "key": "yourgiinc",
+   "company": "Yourgi, Inc.",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Account Executive, Yourgi Connect"
+   ],
+   "locations": [
+    "Washington, DC, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c6842dd289f3955b"
+   ],
+   "latest": "2026-12-24",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Yourgi,-Inc.",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 1
+  },
+  {
+   "key": "euclidai",
+   "company": "Euclid AI",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b388529493539968"
+   ],
+   "latest": "2026-12-24",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-24",
@@ -401,7 +499,8 @@
    "first_seen": "2026-12-23",
    "roles": [
     "Large Enterprise AE Manager, Hospitality - West",
-    "PIPELINE - Large Enterprise Account Executive, Hospitality"
+    "PIPELINE - Large Enterprise Account Executive, Hospitality",
+    "Large Enterprise Account Executive, Hospitality"
    ],
    "locations": [
     "Los Angeles, CA, USA",
@@ -409,7 +508,8 @@
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=f0bba6a2e777dece",
-    "https://www.indeed.com/viewjob?jk=23aec77de1158169"
+    "https://www.indeed.com/viewjob?jk=23aec77de1158169",
+    "https://www.indeed.com/viewjob?jk=5699a70a56de6020"
    ],
    "latest": "2026-12-23",
    "website": "https://www.klaviyo.com",
@@ -418,7 +518,7 @@
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-24",
-   "count": 2
+   "count": 3
   },
   {
    "key": "operationary",
@@ -515,6 +615,29 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
+   "last_seen": "2026-12-24",
+   "count": 2
+  },
+  {
+   "key": "redpointsolutions",
+   "company": "RedPoint Solutions",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Atlanta, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=710c44c5b0ab12ad",
+    "https://www.indeed.com/viewjob?jk=5c83c625884aab0f"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://redpointcrm.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Redpoint-Solutions",
+   "employees": "",
+   "industry": "",
+   "remote": false,
    "last_seen": "2026-12-24",
    "count": 2
   },
@@ -625,28 +748,6 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
-   "key": "ringfreecommunications",
-   "company": "Ringfree Communications",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Sales Development Representative (SDR) with Account Executive Career Path"
-   ],
-   "locations": [
-    "Remote, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=fac89195bdc4cb1e"
-   ],
-   "latest": "2026-12-23",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Ringfree-Communications",
-   "employees": "",
-   "industry": "",
-   "remote": true,
    "last_seen": "2026-12-24",
    "count": 1
   },
@@ -1043,7 +1144,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "count": 1
   },
   {
@@ -1289,28 +1390,6 @@
    "count": 1
   },
   {
-   "key": "redpointsolutions",
-   "company": "RedPoint Solutions",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Account Executive"
-   ],
-   "locations": [
-    "Atlanta, GA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=710c44c5b0ab12ad"
-   ],
-   "latest": "2026-12-23",
-   "website": "http://redpointcrm.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Redpoint-Solutions",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
    "key": "traceairtechnologies",
    "company": "TraceAir Technologies",
    "first_seen": "2026-12-24",
@@ -1465,6 +1544,28 @@
    "count": 1
   },
   {
+   "key": "spscommerce",
+   "company": "SPS Commerce",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Strategic Account Executive - Enterprise Supplier Sales"
+   ],
+   "locations": [
+    "Minneapolis, MN, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d8f4c08b0cd09795"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://www.spscommerce.com",
+   "indeed_company": "https://www.indeed.com/cmp/Sps-Commerce",
+   "employees": "1,001 to 5,000",
+   "industry": "Internet And Software",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 1
+  },
+  {
    "key": "xtminternational",
    "company": "XTM International",
    "first_seen": "2026-12-22",
@@ -1555,6 +1656,61 @@
    "count": 4
   },
   {
+   "key": "reliaquest",
+   "company": "ReliaQuest",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Los Angeles, CA, USA",
+    "Philadelphia, PA, USA",
+    "Jersey City, NJ, USA",
+    "Las Vegas, NV, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=4eea6fd391203492",
+    "https://www.indeed.com/viewjob?jk=f96cda064dd308df",
+    "https://www.indeed.com/viewjob?jk=f3509ad63c69a727",
+    "https://www.indeed.com/viewjob?jk=d13baa069efd2448"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://www.reliaquest.com",
+   "indeed_company": "https://www.indeed.com/cmp/Reliaquest",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-24",
+   "count": 4
+  },
+  {
+   "key": "verizon",
+   "company": "Verizon",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Business Sales Account Executive"
+   ],
+   "locations": [
+    "Wallingford, CT, USA",
+    "Charlotte, NC, USA",
+    "Montgomery, AL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c",
+    "https://www.indeed.com/viewjob?jk=062a99afb6614f69",
+    "https://www.indeed.com/viewjob?jk=3a3354c5c34e6c10",
+    "https://www.indeed.com/viewjob?jk=56c8844a7e383310"
+   ],
+   "latest": "2026-12-22",
+   "website": "https://mycareer.verizon.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Verizon",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-24",
+   "count": 4
+  },
+  {
    "key": "thekpmgroup",
    "company": "The KPM Group",
    "first_seen": "2026-12-22",
@@ -1610,32 +1766,6 @@
    "count": 3
   },
   {
-   "key": "reliaquest",
-   "company": "ReliaQuest",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive"
-   ],
-   "locations": [
-    "Los Angeles, CA, USA",
-    "Philadelphia, PA, USA",
-    "Jersey City, NJ, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=4eea6fd391203492",
-    "https://www.indeed.com/viewjob?jk=f96cda064dd308df",
-    "https://www.indeed.com/viewjob?jk=f3509ad63c69a727"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://www.reliaquest.com",
-   "indeed_company": "https://www.indeed.com/cmp/Reliaquest",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-24",
-   "count": 3
-  },
-  {
    "key": "getwhys",
    "company": "Get Whys",
    "first_seen": "2026-12-22",
@@ -1656,31 +1786,6 @@
    "website": "",
    "indeed_company": "",
    "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-24",
-   "count": 3
-  },
-  {
-   "key": "verizon",
-   "company": "Verizon",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Business Sales Account Executive"
-   ],
-   "locations": [
-    "Wallingford, CT, USA",
-    "Charlotte, NC, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=029464cfba1dc97c",
-    "https://www.indeed.com/viewjob?jk=062a99afb6614f69",
-    "https://www.indeed.com/viewjob?jk=3a3354c5c34e6c10"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://mycareer.verizon.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Verizon",
-   "employees": "10,000+",
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-24",
@@ -2420,28 +2525,6 @@
    "count": 1
   },
   {
-   "key": "precisely",
-   "company": "Precisely",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Enterprise Account Executive, CX Solutions"
-   ],
-   "locations": [
-    "Remote, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=063e2e9aec7a4f58"
-   ],
-   "latest": "2026-12-22",
-   "website": "http://www.precisely.com",
-   "indeed_company": "https://www.indeed.com/cmp/Precisely-1",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-23",
-   "count": 1
-  },
-  {
    "key": "patsnap",
    "company": "Patsnap",
    "first_seen": "2026-12-23",
@@ -2504,7 +2587,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "count": 1
   },
   {
@@ -2853,7 +2936,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "count": 1
   },
   {
@@ -3051,7 +3134,7 @@
    "employees": "51 to 200",
    "industry": "Media News And Publishing",
    "remote": false,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "count": 1
   },
   {
