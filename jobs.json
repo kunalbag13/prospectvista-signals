@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T08:07:17Z",
- "count": 158,
+ "updated": "2026-12-25T19:28:34Z",
+ "count": 160,
  "rows": [
   {
    "key": "genesys",
@@ -51,6 +51,50 @@
    "latest": "2026-12-25",
    "website": "",
    "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-25",
+   "count": 1
+  },
+  {
+   "key": "speakyspeakercom",
+   "company": "Speakyspeaker.com",
+   "first_seen": "2026-12-25",
+   "roles": [
+    "Director of Sales & Marketing"
+   ],
+   "locations": [
+    "Burbank, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=57cce0038afea6ae"
+   ],
+   "latest": "2026-12-25",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-25",
+   "count": 1
+  },
+  {
+   "key": "southeasternmediacorporation",
+   "company": "SouthEastern Media Corporation",
+   "first_seen": "2026-12-25",
+   "roles": [
+    "National Sales Director"
+   ],
+   "locations": [
+    "Lynchburg, VA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=40aee3d005d7f050"
+   ],
+   "latest": "2026-12-25",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Southeastern-Media-Corporation",
    "employees": "",
    "industry": "",
    "remote": false,
@@ -709,11 +753,13 @@
    ],
    "locations": [
     "USA",
-    "Manhattan, NY, USA"
+    "Manhattan, NY, USA",
+    "NJ, USA"
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=d02cbc2e84acaad2",
-    "https://www.indeed.com/viewjob?jk=597cbd74973f9098"
+    "https://www.indeed.com/viewjob?jk=597cbd74973f9098",
+    "https://www.indeed.com/viewjob?jk=1cfc147b1e159c61"
    ],
    "latest": "2026-12-23",
    "website": "",
@@ -722,7 +768,7 @@
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-25",
-   "count": 2
+   "count": 3
   },
   {
    "key": "salesforce",
@@ -799,6 +845,30 @@
    "count": 2
   },
   {
+   "key": "ramp",
+   "company": "Ramp",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive | Juno"
+   ],
+   "locations": [
+    "New York, NY, USA",
+    "Denver, CO, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=29b52c59a91859f0",
+    "https://www.indeed.com/viewjob?jk=f94e1b6e30eed4e0"
+   ],
+   "latest": "2026-12-23",
+   "website": "http://ramp.network",
+   "indeed_company": "https://www.indeed.com/cmp/Ramp-2",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-25",
+   "count": 2
+  },
+  {
    "key": "gravyty",
    "company": "Gravyty",
    "first_seen": "2026-12-23",
@@ -862,28 +932,6 @@
    "industry": "Internet And Software",
    "remote": false,
    "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
-   "key": "ramp",
-   "company": "Ramp",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Enterprise Account Executive | Juno"
-   ],
-   "locations": [
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=29b52c59a91859f0"
-   ],
-   "latest": "2026-12-23",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Ramp-2",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-25",
    "count": 1
   },
   {
@@ -1697,7 +1745,7 @@
    "employees": "1,001 to 5,000",
    "industry": "Internet And Software",
    "remote": false,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "count": 1
   },
   {
