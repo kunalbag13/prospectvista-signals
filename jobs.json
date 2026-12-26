@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-25T19:28:34Z",
- "count": 160,
+ "updated": "2026-12-26T07:50:16Z",
+ "count": 162,
  "rows": [
+  {
+   "key": "flosum",
+   "company": "Flosum",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Mid-Market Account Executive- US",
+    "VP of Sales, North America"
+   ],
+   "locations": [
+    "San Ramon, CA, USA",
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=fbf2d26190fcf21a",
+    "https://www.indeed.com/viewjob?jk=805fdd68ea2806e7"
+   ],
+   "latest": "2026-12-26",
+   "website": "https://www.flosum.com",
+   "indeed_company": "https://www.indeed.com/cmp/Flosum",
+   "employees": "2 to 10",
+   "industry": "Consulting And Business Services",
+   "remote": true,
+   "last_seen": "2026-12-26",
+   "count": 2
+  },
   {
    "key": "genesys",
    "company": "Genesys",
@@ -32,7 +57,7 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 5
   },
   {
@@ -54,7 +79,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -76,7 +101,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -98,7 +123,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -139,7 +164,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 10
   },
   {
@@ -169,7 +194,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 5
   },
   {
@@ -197,7 +222,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 3
   },
   {
@@ -221,7 +246,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -246,7 +271,7 @@
    "employees": "1,001 to 5,000",
    "industry": "Internet And Software",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -271,7 +296,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -295,7 +320,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -319,7 +344,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -344,7 +369,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -368,7 +393,79 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "count": 2
+  },
+  {
+   "key": "transfr",
+   "company": "Transfr",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Account Executive (CA)"
+   ],
+   "locations": [
+    "San Diego, CA, USA",
+    "Los Angeles, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=28fca2270ed4dc06",
+    "https://www.indeed.com/viewjob?jk=b7b6b8f751aca3fd"
+   ],
+   "latest": "2026-12-24",
+   "website": "http://transfrvr.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Transfr-2",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-26",
+   "count": 2
+  },
+  {
+   "key": "yourgiinc",
+   "company": "Yourgi, Inc.",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Account Executive, Yourgi Connect"
+   ],
+   "locations": [
+    "Washington, DC, USA",
+    "TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c6842dd289f3955b",
+    "https://www.indeed.com/viewjob?jk=2023ca3bcd97b2e7"
+   ],
+   "latest": "2026-12-24",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Yourgi,-Inc.",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-26",
+   "count": 2
+  },
+  {
+   "key": "descartessystemsgroup",
+   "company": "Descartes Systems Group",
+   "first_seen": "2026-12-26",
+   "roles": [
+    "Account Executive",
+    "Strategic Account Executive-LSP"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=764f8ae9dc6c3b22",
+    "https://www.indeed.com/viewjob?jk=d1de5db60d83bc8e"
+   ],
+   "latest": "2026-12-24",
+   "website": "https://www.descartes.com",
+   "indeed_company": "https://www.indeed.com/cmp/Descartes-Systems-Group",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -390,7 +487,7 @@
    "employees": "11 to 50",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -412,7 +509,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -434,29 +531,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
-   "count": 1
-  },
-  {
-   "key": "transfr",
-   "company": "Transfr",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Account Executive (CA)"
-   ],
-   "locations": [
-    "San Diego, CA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=28fca2270ed4dc06"
-   ],
-   "latest": "2026-12-24",
-   "website": "http://transfrvr.com/",
-   "indeed_company": "https://www.indeed.com/cmp/Transfr-2",
-   "employees": "51 to 200",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -478,7 +553,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -500,7 +575,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -522,7 +597,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -544,29 +619,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
-   "count": 1
-  },
-  {
-   "key": "yourgiinc",
-   "company": "Yourgi, Inc.",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Account Executive, Yourgi Connect"
-   ],
-   "locations": [
-    "Washington, DC, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=c6842dd289f3955b"
-   ],
-   "latest": "2026-12-24",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Yourgi,-Inc.",
-   "employees": "",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -588,7 +641,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -610,7 +663,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -690,7 +743,7 @@
    "employees": "10,000+",
    "industry": "Consulting And Business Services",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 3
   },
   {
@@ -741,7 +794,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 3
   },
   {
@@ -792,7 +845,7 @@
    "employees": "Decline to state",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -816,7 +869,7 @@
    "employees": "11 to 50",
    "industry": "Internet And Software",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -841,7 +894,7 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 2
   },
   {
@@ -953,28 +1006,6 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
-   "count": 1
-  },
-  {
-   "key": "flosum",
-   "company": "Flosum",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Mid-Market Account Executive- US"
-   ],
-   "locations": [
-    "San Ramon, CA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=fbf2d26190fcf21a"
-   ],
-   "latest": "2026-12-23",
-   "website": "https://www.flosum.com",
-   "indeed_company": "https://www.indeed.com/cmp/Flosum",
-   "employees": "2 to 10",
-   "industry": "Consulting And Business Services",
-   "remote": true,
    "last_seen": "2026-12-25",
    "count": 1
   },
@@ -1107,7 +1138,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1129,7 +1160,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1151,7 +1182,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1173,7 +1204,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1195,7 +1226,7 @@
    "employees": "201 to 500",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1217,7 +1248,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1239,7 +1270,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1261,7 +1292,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1283,7 +1314,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1305,7 +1336,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1349,7 +1380,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1371,7 +1402,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1393,7 +1424,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1415,7 +1446,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1437,7 +1468,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1459,7 +1490,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1481,7 +1512,7 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1503,7 +1534,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1525,7 +1556,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1547,7 +1578,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1569,7 +1600,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1591,7 +1622,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1613,7 +1644,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1635,7 +1666,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1679,7 +1710,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1701,7 +1732,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1723,7 +1754,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
@@ -1745,7 +1776,29 @@
    "employees": "1,001 to 5,000",
    "industry": "Internet And Software",
    "remote": false,
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "count": 1
+  },
+  {
+   "key": "zackatlabs",
+   "company": "Zackat Labs",
+   "first_seen": "2026-12-26",
+   "roles": [
+    "Senior Sales Director \u2013 Connected Worker Safety Solutions"
+   ],
+   "locations": [
+    "Plano, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=5ffedb3ea972cf81"
+   ],
+   "latest": "2026-12-23",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Zackat-Labs",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-26",
    "count": 1
   },
   {
