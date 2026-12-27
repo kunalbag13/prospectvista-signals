@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T07:47:52Z",
- "count": 164,
+ "updated": "2026-12-27T18:36:22Z",
+ "count": 165,
  "rows": [
   {
    "key": "devbatchinc",
@@ -140,6 +140,28 @@
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-26",
+   "count": 1
+  },
+  {
+   "key": "heirexplorationandinvestigationsllc",
+   "company": "Heir Exploration and Investigations, LLC",
+   "first_seen": "2026-12-27",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0aa12890cae15e30"
+   ],
+   "latest": "2026-12-26",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-27",
    "count": 1
   },
   {
