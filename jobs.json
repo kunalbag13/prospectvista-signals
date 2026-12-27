@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-26T18:25:25Z",
- "count": 163,
+ "updated": "2026-12-27T07:47:52Z",
+ "count": 164,
  "rows": [
+  {
+   "key": "devbatchinc",
+   "company": "DevBatch Inc",
+   "first_seen": "2026-12-27",
+   "roles": [
+    "VP of Sales (Founding US Sales Leader)"
+   ],
+   "locations": [
+    "Addison, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c840edd9d8b1ad0e"
+   ],
+   "latest": "2026-12-27",
+   "website": "https://www.devbatch.com",
+   "indeed_company": "https://www.indeed.com/cmp/Devbatch-Inc",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-27",
+   "count": 1
+  },
+  {
+   "key": "clera",
+   "company": "CLERA",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive",
+    "VP of Sales",
+    "Sales Development Representative",
+    "Commercial Account Executive",
+    "Business Development Representative (BDR)",
+    "Senior Enterprise Account Executive",
+    "Head of Sales",
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Chicago, IL, USA",
+    "USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
+    "https://www.indeed.com/viewjob?jk=8370d0e7059db7fb",
+    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
+    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
+    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
+    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
+    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
+    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
+    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
+    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c"
+   ],
+   "latest": "2026-12-26",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-27",
+   "count": 10
+  },
   {
    "key": "gartner",
    "company": "Gartner",
@@ -29,7 +92,7 @@
    "employees": "10,000+",
    "industry": "Consulting And Business Services",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 4
   },
   {
@@ -54,7 +117,7 @@
    "employees": "2 to 10",
    "industry": "Consulting And Business Services",
    "remote": true,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -88,7 +151,8 @@
     "Senior Account Executive, Healthcare \u2013 Enterprise East",
     "Sr. Account Executive - Healthcare, US EnterpriseEast",
     "Senior Account Executive \u2013 Enterprise East",
-    "Senior Account Executive, Mid-Market"
+    "Senior Account Executive, Mid-Market",
+    "Senior Account Executive, Financial Services \u2013 Enterprise East"
    ],
    "locations": [
     "CA, USA",
@@ -101,7 +165,8 @@
     "https://www.indeed.com/viewjob?jk=b9e7347734bb7f3c",
     "https://www.indeed.com/viewjob?jk=9fe4d170ca45d5da",
     "https://www.indeed.com/viewjob?jk=b5ea74e78136bbf9",
-    "https://www.indeed.com/viewjob?jk=d8619816828d5e10"
+    "https://www.indeed.com/viewjob?jk=d8619816828d5e10",
+    "https://www.indeed.com/viewjob?jk=5e5d1b381b03ca04"
    ],
    "latest": "2026-12-25",
    "website": "https://www.genesys.com/",
@@ -109,8 +174,8 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-26",
-   "count": 5
+   "last_seen": "2026-12-27",
+   "count": 6
   },
   {
    "key": "bravoscales",
@@ -131,7 +196,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 1
   },
   {
@@ -153,7 +218,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 1
   },
   {
@@ -175,49 +240,8 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 1
-  },
-  {
-   "key": "clera",
-   "company": "CLERA",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive",
-    "VP of Sales",
-    "Sales Development Representative",
-    "Commercial Account Executive",
-    "Business Development Representative (BDR)",
-    "Senior Enterprise Account Executive",
-    "Head of Sales",
-    "Enterprise Account Executive"
-   ],
-   "locations": [
-    "San Francisco, CA, USA",
-    "Chicago, IL, USA",
-    "USA",
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=87adb55ec0590fb2",
-    "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
-    "https://www.indeed.com/viewjob?jk=8370d0e7059db7fb",
-    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
-    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
-    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
-    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
-    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
-    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
-    "https://www.indeed.com/viewjob?jk=728170383fb08b31"
-   ],
-   "latest": "2026-12-24",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Clera",
-   "employees": "",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-26",
-   "count": 10
   },
   {
    "key": "gitlabinc",
@@ -274,7 +298,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 3
   },
   {
@@ -299,7 +323,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 3
   },
   {
@@ -373,7 +397,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -397,7 +421,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -446,7 +470,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -470,7 +494,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -518,7 +542,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 2
   },
   {
@@ -694,7 +718,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 1
   },
   {
@@ -716,7 +740,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "count": 1
   },
   {
