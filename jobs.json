@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-27T18:36:22Z",
- "count": 165,
+ "updated": "2026-12-28T08:52:18Z",
+ "count": 167,
  "rows": [
+  {
+   "key": "farmersinsurancegroup",
+   "company": "Farmers Insurance Group",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Insurance Sales Development Representative SDR"
+   ],
+   "locations": [
+    "Huntsville, AL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=38e85d9c1c800e77"
+   ],
+   "latest": "2026-12-28",
+   "website": "https://www.farmers.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Farmers-Insurance-Group",
+   "employees": "10,000+",
+   "industry": "Insurance",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
   {
    "key": "devbatchinc",
    "company": "DevBatch Inc",
@@ -21,7 +43,29 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "puck",
+   "company": "Puck",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Founding Sales Development Representative"
+   ],
+   "locations": [
+    "San Francisco, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=1065d9c83332abbb"
+   ],
+   "latest": "2026-12-27",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Puck",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-28",
    "count": 1
   },
   {
@@ -62,7 +106,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "count": 10
   },
   {
@@ -92,7 +136,7 @@
    "employees": "10,000+",
    "industry": "Consulting And Business Services",
    "remote": false,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "count": 4
   },
   {
@@ -117,7 +161,7 @@
    "employees": "2 to 10",
    "industry": "Consulting And Business Services",
    "remote": true,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "count": 2
   },
   {
