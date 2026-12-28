@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-28T08:52:18Z",
- "count": 167,
+ "updated": "2026-12-28T23:32:05Z",
+ "count": 183,
  "rows": [
+  {
+   "key": "clera",
+   "company": "CLERA",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive",
+    "VP of Sales",
+    "Sales Development Representative",
+    "Commercial Account Executive",
+    "Business Development Representative (BDR)",
+    "Senior Enterprise Account Executive",
+    "Head of Sales",
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Chicago, IL, USA",
+    "USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
+    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
+    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
+    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
+    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
+    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
+    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
+    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c",
+    "https://www.indeed.com/viewjob?jk=2d91d60eac1d7ad0",
+    "https://www.indeed.com/viewjob?jk=7e1efe33ed28a900"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 10
+  },
+  {
+   "key": "aiprise",
+   "company": "AiPrise",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Sales Development Representative (SDR) - US",
+    "Strategic Sales Development Representative - US",
+    "Field SDR (Events) - US"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=a0fb029e46162c40",
+    "https://www.indeed.com/viewjob?jk=d63a2a2d80e73bdd",
+    "https://www.indeed.com/viewjob?jk=c20c010849193cad"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Aiprise",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 3
+  },
+  {
+   "key": "maledatech",
+   "company": "Maleda Tech",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Account Executive, Columbus (OH)",
+    "Account Executive, North Vermont (VT)",
+    "Senior Account Executive, Charleston (SC)"
+   ],
+   "locations": [
+    "Remote, USA",
+    "VT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=bf7d0f9d3483b8d1",
+    "https://www.indeed.com/viewjob?jk=a51e166f989a9b62",
+    "https://www.indeed.com/viewjob?jk=0aac347ca9eb7710"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Maleda-Tech",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 3
+  },
+  {
+   "key": "iworqsystemsinc",
+   "company": "iWorQ Systems Inc",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Account Executive - TextMyGov",
+    "Sales Development Representative - TextMyGov"
+   ],
+   "locations": [
+    "Logan, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=1f45b77786d3fefc",
+    "https://www.indeed.com/viewjob?jk=93f668ab35efe6f9"
+   ],
+   "latest": "2026-12-28",
+   "website": "https://www.iworq.com",
+   "indeed_company": "https://www.indeed.com/cmp/Iworq-Systems-Inc",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 2
+  },
   {
    "key": "farmersinsurancegroup",
    "company": "Farmers Insurance Group",
@@ -20,6 +138,292 @@
    "indeed_company": "https://www.indeed.com/cmp/Farmers-Insurance-Group",
    "employees": "10,000+",
    "industry": "Insurance",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "dentalintelligenceinc",
+   "company": "Dental Intelligence Inc",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Payments Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=8f002da82760c861"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "servicechannel",
+   "company": "ServiceChannel",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=902271c448c9aad4"
+   ],
+   "latest": "2026-12-28",
+   "website": "https://www.servicechannel.com",
+   "indeed_company": "https://www.indeed.com/cmp/Servicechannel",
+   "employees": "201 to 500",
+   "industry": "Internet And Software",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "avetta",
+   "company": "Avetta",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Account Executive, Enterprise SaaS Sales (WEST REGION)"
+   ],
+   "locations": [
+    "Lehi, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0cf959e2089623df"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.avetta.com",
+   "indeed_company": "https://www.indeed.com/cmp/Avetta-4",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "anaplan",
+   "company": "Anaplan",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Major Account Executive"
+   ],
+   "locations": [
+    "Hartford, CT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0e28b8077a67d431"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.anaplan.com",
+   "indeed_company": "https://www.indeed.com/cmp/Anaplan-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "pingidentity",
+   "company": "Ping Identity",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Strategic Account Executive"
+   ],
+   "locations": [
+    "Columbus, OH, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=3bfea92c8ba4df91"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.pingidentity.com",
+   "indeed_company": "https://www.indeed.com/cmp/Ping-Identity",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "fourkites",
+   "company": "FourKites",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0531df72eff390b9"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.fourkites.com",
+   "indeed_company": "https://www.indeed.com/cmp/Fourkites",
+   "employees": "501 to 1,000",
+   "industry": "Transport And Freight",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "boozallenhamilton",
+   "company": "Booz Allen Hamilton",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "McLean, VA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=ccf3ec0284b13786"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.boozallen.com",
+   "indeed_company": "https://www.indeed.com/cmp/Booz-Allen-Hamilton",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "sharebite",
+   "company": "ShareBite",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Enterprise Account Executive - NYC"
+   ],
+   "locations": [
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=9d7b093ef1b5961a"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Sharebite",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "pavago",
+   "company": "Pavago",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Austin, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=ef321cbfb6f53120"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Pavago",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "phoenixhospitalgroup",
+   "company": "Phoenix Hospital Group",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Area Sales Director"
+   ],
+   "locations": [
+    "Kerrville, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=1ddaa1c625248d0e"
+   ],
+   "latest": "2026-12-28",
+   "website": "https://www.phoenixhospitalgroup.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Phoenix-Hospital-Group-2",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "saleslink360",
+   "company": "SalesLink 360",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=00bb227e9958d497"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://saleslink360.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Saleslink-360",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "integris",
+   "company": "Integris",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Cedar Park, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=49978e92443a8331"
+   ],
+   "latest": "2026-12-28",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Integris-1",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-28",
+   "count": 1
+  },
+  {
+   "key": "cin7",
+   "company": "Cin7",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Denver, CO, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=a7372011d10a34af"
+   ],
+   "latest": "2026-12-28",
+   "website": "https://www.cin7.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Cin7",
+   "employees": "11 to 50",
+   "industry": "",
    "remote": false,
    "last_seen": "2026-12-28",
    "count": 1
@@ -67,47 +471,6 @@
    "remote": false,
    "last_seen": "2026-12-28",
    "count": 1
-  },
-  {
-   "key": "clera",
-   "company": "CLERA",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Account Executive",
-    "VP of Sales",
-    "Sales Development Representative",
-    "Commercial Account Executive",
-    "Business Development Representative (BDR)",
-    "Senior Enterprise Account Executive",
-    "Head of Sales",
-    "Enterprise Account Executive"
-   ],
-   "locations": [
-    "San Francisco, CA, USA",
-    "Chicago, IL, USA",
-    "USA",
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=8fa1d699183f0643",
-    "https://www.indeed.com/viewjob?jk=8370d0e7059db7fb",
-    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
-    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
-    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
-    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
-    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
-    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
-    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
-    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c"
-   ],
-   "latest": "2026-12-26",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Clera",
-   "employees": "",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-28",
-   "count": 10
   },
   {
    "key": "gartner",
