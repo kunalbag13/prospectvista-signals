@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-29T08:50:21Z",
- "count": 193,
+ "updated": "2026-12-29T20:58:07Z",
+ "count": 210,
  "rows": [
+  {
+   "key": "clera",
+   "company": "CLERA",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive",
+    "VP of Sales",
+    "Sales Development Representative",
+    "Commercial Account Executive",
+    "Business Development Representative (BDR)",
+    "Senior Enterprise Account Executive",
+    "Head of Sales",
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Chicago, IL, USA",
+    "USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
+    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
+    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
+    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
+    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
+    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
+    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c",
+    "https://www.indeed.com/viewjob?jk=2d91d60eac1d7ad0",
+    "https://www.indeed.com/viewjob?jk=7e1efe33ed28a900",
+    "https://www.indeed.com/viewjob?jk=7844965d14ff8d93"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 10
+  },
   {
    "key": "genesys",
    "company": "Genesys",
@@ -68,6 +109,135 @@
    "remote": false,
    "last_seen": "2026-12-29",
    "count": 5
+  },
+  {
+   "key": "salesforce",
+   "company": "Salesforce",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Strategic Account Executive",
+    "Enterprise Account Executive - Listen Labs",
+    "Qualified Business Development Rep"
+   ],
+   "locations": [
+    "Austin, TX, USA",
+    "New York, NY, USA",
+    "San Francisco, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d5cdf22ac95ac6bd",
+    "https://www.indeed.com/viewjob?jk=287524e3147aed89",
+    "https://www.indeed.com/viewjob?jk=1ee387de06c95425"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Salesforce",
+   "employees": "Decline to state",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 3
+  },
+  {
+   "key": "rjyoung",
+   "company": "RJ Young",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Knoxville, TN, USA",
+    "Bowling Green, KY, USA",
+    "Nashville, TN, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=2be3ed34d6f8d511",
+    "https://www.indeed.com/viewjob?jk=9e419c9d386a907a",
+    "https://www.indeed.com/viewjob?jk=bce8afb0c3c2d6e7"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.rjyoung.com",
+   "indeed_company": "https://www.indeed.com/cmp/Rj-Young",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 3
+  },
+  {
+   "key": "rippling",
+   "company": "Rippling",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Account Executive, Mid-Market (Verticals)"
+   ],
+   "locations": [
+    "Chicago, IL, USA",
+    "San Francisco, CA, USA",
+    "Seattle, WA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=7c111f5dd652af00",
+    "https://www.indeed.com/viewjob?jk=ae9eed0c2b058332",
+    "https://www.indeed.com/viewjob?jk=7c2834bd6599a106"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.rippling.com",
+   "indeed_company": "https://www.indeed.com/cmp/Rippling",
+   "employees": "1",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 3
+  },
+  {
+   "key": "anaplan",
+   "company": "Anaplan",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Major Account Executive",
+    "Enterprise Account Executive - SLED"
+   ],
+   "locations": [
+    "Hartford, CT, USA",
+    "Austin, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0e28b8077a67d431",
+    "https://www.indeed.com/viewjob?jk=84e50e84290a5e06"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.anaplan.com",
+   "indeed_company": "https://www.indeed.com/cmp/Anaplan-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 2
+  },
+  {
+   "key": "otterpr",
+   "company": "Otter PR",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Account Executive \u2013 Public Relations",
+    "High-Ticket B2B Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=ec1d7e778ffe90b9",
+    "https://www.indeed.com/viewjob?jk=fa976e59c49b3c67"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://otterpr.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Otter-PR",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 2
   },
   {
    "key": "darktrace",
@@ -224,45 +394,290 @@
    "count": 1
   },
   {
-   "key": "clera",
-   "company": "CLERA",
-   "first_seen": "2026-12-22",
+   "key": "arcticwolfnetworks",
+   "company": "Arctic Wolf Networks",
+   "first_seen": "2026-12-29",
    "roles": [
-    "Account Executive",
-    "VP of Sales",
-    "Sales Development Representative",
-    "Commercial Account Executive",
-    "Business Development Representative (BDR)",
-    "Senior Enterprise Account Executive",
-    "Head of Sales",
-    "Enterprise Account Executive"
+    "Account Executive - Enterprise"
    ],
    "locations": [
-    "San Francisco, CA, USA",
-    "Chicago, IL, USA",
-    "USA",
-    "New York, NY, USA"
+    "Remote, USA"
    ],
    "jobs": [
-    "https://www.indeed.com/viewjob?jk=dd6a3f789f2528ec",
-    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
-    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
-    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
-    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
-    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
-    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
-    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c",
-    "https://www.indeed.com/viewjob?jk=2d91d60eac1d7ad0",
-    "https://www.indeed.com/viewjob?jk=7e1efe33ed28a900"
+    "https://www.indeed.com/viewjob?jk=ffe967415da3e6ef"
    ],
-   "latest": "2026-12-28",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Clera",
-   "employees": "",
+   "latest": "2026-12-29",
+   "website": "http://www.arcticwolf.com",
+   "indeed_company": "https://www.indeed.com/cmp/Arctic-Wolf-Networks",
+   "employees": "51 to 200",
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-29",
-   "count": 10
+   "count": 1
+  },
+  {
+   "key": "hginsights",
+   "company": "HG Insights",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=e6beaebb230cd9e5"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.hginsights.com",
+   "indeed_company": "https://www.indeed.com/cmp/Hg-Insights",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "neo4j",
+   "company": "Neo4j",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Sr. Enterprise Account Executive"
+   ],
+   "locations": [
+    "Portland, OR, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=bfe76b1b142d622f"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.neo4j.com",
+   "indeed_company": "https://www.indeed.com/cmp/Neo4j",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "sentinelone",
+   "company": "SentinelOne",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Enterprise Account Executive - South Florida"
+   ],
+   "locations": [
+    "West Palm Beach, FL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=aa6a50d4168d2f56"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.sentinelone.com",
+   "indeed_company": "https://www.indeed.com/cmp/Sentinelone",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "thesolutionsteaminc",
+   "company": "The Solutions Team, Inc.",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Director of Sales"
+   ],
+   "locations": [
+    "Flowood, MS, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=11a54e2e29c37233"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.mysolutionsteam.com",
+   "indeed_company": "https://www.indeed.com/cmp/The-Solutions-Team,-Inc.-1",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "axon",
+   "company": "Axon",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Senior Account Executive, Mid-Market"
+   ],
+   "locations": [
+    "Tampa, FL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=8d98b143bdd6240f"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.axon.com/company/careers",
+   "indeed_company": "https://www.indeed.com/cmp/Axon",
+   "employees": "501 to 1,000",
+   "industry": "Industrial Manufacturing",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "minitab",
+   "company": "Minitab",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Senior Account Executive - Enterprise Sales"
+   ],
+   "locations": [
+    "Denver, CO, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=a1b3b4ee6dc57ed2"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Minitab",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "ellisislandcasinovillagepubsmtcharleston",
+   "company": "Ellis Island Casino, Village Pubs, Mt. Charleston",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Director of Sales - East Coast - Marker Trax"
+   ],
+   "locations": [
+    "Las Vegas, NV, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c7ee13258340d60c"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "whitecollars",
+   "company": "Whitecollars",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=53f33f76b6d6f7e1"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.whitecollars.net",
+   "indeed_company": "https://www.indeed.com/cmp/Whitecollars",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "harborcompliance",
+   "company": "Harbor Compliance",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c79cf035756e63fb"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.harborcompliance.com",
+   "indeed_company": "https://www.indeed.com/cmp/Harbor-Compliance",
+   "employees": "11 to 50",
+   "industry": "Consulting And Business Services",
+   "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "breadcrumbsai",
+   "company": "Breadcrumbs AI",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Outbound Sales Representative (SDR), Restaurant Software"
+   ],
+   "locations": [
+    "Chester Springs, PA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=faae77a7e4ada25b"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Breadcrumbs-Ai",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "liferayinc",
+   "company": "LIFERAY, INC.",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Senior Account Executive"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=203daef4e78d6276"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.liferay.com/es/",
+   "indeed_company": "https://www.indeed.com/cmp/Liferay,-Inc.",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "littlevictoriesholdings",
+   "company": "Little Victories Holdings",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Founding Freight Sales Executive - Path to Sales Director"
+   ],
+   "locations": [
+    "Grand Rapids, MI, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=dd40f9c341a9978c"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Little-Victories-Holdings",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 1
   },
   {
    "key": "aiprise",
@@ -366,6 +781,53 @@
    "count": 2
   },
   {
+   "key": "boozallenhamilton",
+   "company": "Booz Allen Hamilton",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "McLean, VA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=ccf3ec0284b13786",
+    "https://www.indeed.com/viewjob?jk=6f4f36e3dff6537d"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.boozallen.com",
+   "indeed_company": "https://www.indeed.com/cmp/Booz-Allen-Hamilton",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 2
+  },
+  {
+   "key": "textmygov",
+   "company": "TextMyGov",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Account Executive - TextMyGov",
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Logan, UT, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=1f45b77786d3fefc",
+    "https://www.indeed.com/viewjob?jk=93f668ab35efe6f9"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://textmygov.com",
+   "indeed_company": "https://www.indeed.com/cmp/Textmygov",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-29",
+   "count": 2
+  },
+  {
    "key": "farmersinsurancegroup",
    "company": "Farmers Insurance Group",
    "first_seen": "2026-12-28",
@@ -454,28 +916,6 @@
    "count": 1
   },
   {
-   "key": "anaplan",
-   "company": "Anaplan",
-   "first_seen": "2026-12-28",
-   "roles": [
-    "Major Account Executive"
-   ],
-   "locations": [
-    "Hartford, CT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=0e28b8077a67d431"
-   ],
-   "latest": "2026-12-28",
-   "website": "http://www.anaplan.com",
-   "indeed_company": "https://www.indeed.com/cmp/Anaplan-1",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-29",
-   "count": 1
-  },
-  {
    "key": "pingidentity",
    "company": "Ping Identity",
    "first_seen": "2026-12-28",
@@ -516,28 +956,6 @@
    "employees": "501 to 1,000",
    "industry": "Transport And Freight",
    "remote": true,
-   "last_seen": "2026-12-29",
-   "count": 1
-  },
-  {
-   "key": "boozallenhamilton",
-   "company": "Booz Allen Hamilton",
-   "first_seen": "2026-12-28",
-   "roles": [
-    "Enterprise Account Executive"
-   ],
-   "locations": [
-    "McLean, VA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=ccf3ec0284b13786"
-   ],
-   "latest": "2026-12-28",
-   "website": "http://www.boozallen.com",
-   "indeed_company": "https://www.indeed.com/cmp/Booz-Allen-Hamilton",
-   "employees": "10,000+",
-   "industry": "",
-   "remote": false,
    "last_seen": "2026-12-29",
    "count": 1
   },
@@ -714,6 +1132,28 @@
    "employees": "",
    "industry": "",
    "remote": true,
+   "last_seen": "2026-12-29",
+   "count": 1
+  },
+  {
+   "key": "logicsolutions",
+   "company": "Logic Solutions",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Ann Arbor, MI, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=684bd1028227eef5"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.logicsolutions.com",
+   "indeed_company": "https://www.indeed.com/cmp/Logic-Solutions",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
    "last_seen": "2026-12-29",
    "count": 1
   },
@@ -1554,31 +1994,6 @@
    "remote": true,
    "last_seen": "2026-12-25",
    "count": 3
-  },
-  {
-   "key": "salesforce",
-   "company": "Salesforce",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Strategic Account Executive",
-    "Enterprise Account Executive - Listen Labs"
-   ],
-   "locations": [
-    "Austin, TX, USA",
-    "New York, NY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d5cdf22ac95ac6bd",
-    "https://www.indeed.com/viewjob?jk=287524e3147aed89"
-   ],
-   "latest": "2026-12-23",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Salesforce",
-   "employees": "Decline to state",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-26",
-   "count": 2
   },
   {
    "key": "asterasoftware",
@@ -2925,30 +3340,6 @@
    "indeed_company": "https://www.indeed.com/cmp/Klir",
    "employees": "11 to 50",
    "industry": "Internet And Software",
-   "remote": false,
-   "last_seen": "2026-12-25",
-   "count": 2
-  },
-  {
-   "key": "rjyoung",
-   "company": "RJ Young",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Sales Development Representative"
-   ],
-   "locations": [
-    "Knoxville, TN, USA",
-    "Bowling Green, KY, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=2be3ed34d6f8d511",
-    "https://www.indeed.com/viewjob?jk=9e419c9d386a907a"
-   ],
-   "latest": "2026-12-22",
-   "website": "http://www.rjyoung.com",
-   "indeed_company": "https://www.indeed.com/cmp/Rj-Young",
-   "employees": "501 to 1,000",
-   "industry": "",
    "remote": false,
    "last_seen": "2026-12-25",
    "count": 2
