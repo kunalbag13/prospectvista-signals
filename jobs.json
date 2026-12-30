@@ -1,7 +1,223 @@
 {
- "updated": "2026-12-29T20:58:07Z",
- "count": 210,
+ "updated": "2026-12-30T08:40:23Z",
+ "count": 223,
  "rows": [
+  {
+   "key": "gong",
+   "company": "Gong",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Commercial Account Executive",
+    "Mid-Market Account Executive",
+    "Commercial Account Executive - Industry Expansion"
+   ],
+   "locations": [
+    "Chicago, IL, USA",
+    "Salt Lake City, UT, USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d03e77a45fc3ddf3",
+    "https://www.indeed.com/viewjob?jk=4261b8fede747727",
+    "https://www.indeed.com/viewjob?jk=3e6c505e555f8ce1",
+    "https://www.indeed.com/viewjob?jk=c63f6ca5952ca05f"
+   ],
+   "latest": "2026-12-30",
+   "website": "https://www.gong.io",
+   "indeed_company": "https://www.indeed.com/cmp/Gong-7",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 4
+  },
+  {
+   "key": "databricks",
+   "company": "Databricks",
+   "first_seen": "2026-12-24",
+   "roles": [
+    "Startup Account Executive",
+    "Sr. Strategic Core Account Executive - Telco",
+    "Geo Core Account Executive- Sports Vertical"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Dallas, TX, USA",
+    "Los Angeles, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=cc94ccaf4d1171c9",
+    "https://www.indeed.com/viewjob?jk=bbc6f5250263d300",
+    "https://www.indeed.com/viewjob?jk=d5b1adafe6f4841f"
+   ],
+   "latest": "2026-12-30",
+   "website": "https://www.databricks.com",
+   "indeed_company": "https://www.indeed.com/cmp/Databricks",
+   "employees": "5,001 to 10,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 3
+  },
+  {
+   "key": "navex",
+   "company": "NAVEX",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Senior Account Executive - Mid Market, Healthcare",
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA",
+    "Portland, OR, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=314727df6e4b374d",
+    "https://www.indeed.com/viewjob?jk=8f3dc2df775ff54c"
+   ],
+   "latest": "2026-12-30",
+   "website": "https://www.navex.com/en-us/",
+   "indeed_company": "https://www.indeed.com/cmp/Navex-2",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 2
+  },
+  {
+   "key": "frontlineeducation",
+   "company": "Frontline Education",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Enterprise Account Executive - Boston or Philly",
+    "National Sales Director, Student"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d56d19be09820080",
+    "https://www.indeed.com/viewjob?jk=1d267bc6c2ab7ba4"
+   ],
+   "latest": "2026-12-30",
+   "website": "http://www.frontlineeducation.com",
+   "indeed_company": "https://www.indeed.com/cmp/Frontline-Education",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 2
+  },
+  {
+   "key": "nccpromax",
+   "company": "NCC/ProMax",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Inside Account Executive, SaaS (F&I)"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=cb5941b24ab34cce"
+   ],
+   "latest": "2026-12-30",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "sigma360",
+   "company": "Sigma360",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Sales Development Representative (SDR) Role"
+   ],
+   "locations": [
+    "Wall Street, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0379c074fd44d323"
+   ],
+   "latest": "2026-12-30",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Sigma360",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "binmastersensorsandtechnologiesllc",
+   "company": "BinMaster Sensors and Technologies LLC",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Director of Sales"
+   ],
+   "locations": [
+    "Lincoln, NE, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=9fbf6ef8fced10c2"
+   ],
+   "latest": "2026-12-30",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "solera",
+   "company": "Solera",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=047a93cf097ec2b4"
+   ],
+   "latest": "2026-12-30",
+   "website": "http://www.solera.com",
+   "indeed_company": "https://www.indeed.com/cmp/Solera",
+   "employees": "5,001 to 10,000",
+   "industry": "Internet And Software",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "vereyo",
+   "company": "Vereyo",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive, Construction Software"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c7f8a39ef26f75e7"
+   ],
+   "latest": "2026-12-30",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
   {
    "key": "clera",
    "company": "CLERA",
@@ -40,7 +256,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 10
   },
   {
@@ -78,7 +294,7 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 7
   },
   {
@@ -107,7 +323,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 5
   },
   {
@@ -135,7 +351,7 @@
    "employees": "Decline to state",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 3
   },
   {
@@ -161,7 +377,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 3
   },
   {
@@ -183,11 +399,64 @@
    ],
    "latest": "2026-12-29",
    "website": "http://www.rippling.com",
-   "indeed_company": "https://www.indeed.com/cmp/Rippling",
-   "employees": "1",
+   "indeed_company": "https://www.indeed.com/cmp/Rippling-9",
+   "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "count": 3
+  },
+  {
+   "key": "neo4j",
+   "company": "Neo4j",
+   "first_seen": "2026-12-29",
+   "roles": [
+    "Sr. Enterprise Account Executive"
+   ],
+   "locations": [
+    "Portland, OR, USA",
+    "Providence, RI, USA",
+    "Boston, MA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=bfe76b1b142d622f",
+    "https://www.indeed.com/viewjob?jk=34a38216e65fcd3d",
+    "https://www.indeed.com/viewjob?jk=23f8d4a918a35d7c"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.neo4j.com",
+   "indeed_company": "https://www.indeed.com/cmp/Neo4j",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 3
+  },
+  {
+   "key": "precisely",
+   "company": "Precisely",
+   "first_seen": "2026-12-23",
+   "roles": [
+    "Enterprise Account Executive, CX Solutions",
+    "Enterprise Account Executive, Insurance & Healthcare CX",
+    "Associate Business Development Rep - Phoenix, AZ or Burlington, MA"
+   ],
+   "locations": [
+    "Remote, USA",
+    "Phoenix, AZ, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=063e2e9aec7a4f58",
+    "https://www.indeed.com/viewjob?jk=5beaba985810f90d",
+    "https://www.indeed.com/viewjob?jk=831a02a9709282cf"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.precisely.com",
+   "indeed_company": "https://www.indeed.com/cmp/Precisely-1",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
    "count": 3
   },
   {
@@ -212,7 +481,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 2
   },
   {
@@ -236,7 +505,31 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "count": 2
+  },
+  {
+   "key": "snapsheet",
+   "company": "Snapsheet",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Senior Account Executive",
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Remote, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=491ff1ef63fca02d",
+    "https://www.indeed.com/viewjob?jk=b607c43761ef4e50"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.snapsheetclaims.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Snapsheet",
+   "employees": "201 to 500",
+   "industry": "Insurance",
+   "remote": true,
+   "last_seen": "2026-12-30",
    "count": 2
   },
   {
@@ -258,7 +551,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -269,7 +562,8 @@
     "Enterprise Account Executive"
    ],
    "locations": [
-    "Sacramento, CA, USA"
+    "Sacramento, CA, USA",
+    "Olympia, WA, USA"
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=f96a804508a6c18a"
@@ -280,7 +574,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -302,7 +596,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -324,7 +618,7 @@
    "employees": "2 to 10",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -346,7 +640,7 @@
    "employees": "201 to 500",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -368,7 +662,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -390,7 +684,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -412,7 +706,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -434,29 +728,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
-   "count": 1
-  },
-  {
-   "key": "neo4j",
-   "company": "Neo4j",
-   "first_seen": "2026-12-29",
-   "roles": [
-    "Sr. Enterprise Account Executive"
-   ],
-   "locations": [
-    "Portland, OR, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=bfe76b1b142d622f"
-   ],
-   "latest": "2026-12-29",
-   "website": "https://www.neo4j.com",
-   "indeed_company": "https://www.indeed.com/cmp/Neo4j",
-   "employees": "501 to 1,000",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -478,7 +750,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -500,7 +772,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -522,7 +794,7 @@
    "employees": "501 to 1,000",
    "industry": "Industrial Manufacturing",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -544,7 +816,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -566,7 +838,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -588,7 +860,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -610,7 +882,7 @@
    "employees": "11 to 50",
    "industry": "Consulting And Business Services",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -632,7 +904,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -654,7 +926,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -676,7 +948,139 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "subject7",
+   "company": "Subject7",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "VA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=3d7c6a0e4000ad2d"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Subject7",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "emburse",
+   "company": "Emburse",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive , Velocity - Addison"
+   ],
+   "locations": [
+    "Dallas, TX, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b6d2b1a685355bb8"
+   ],
+   "latest": "2026-12-29",
+   "website": "http://www.emburse.com",
+   "indeed_company": "https://www.indeed.com/cmp/Emburse",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "security101",
+   "company": "Security 101",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Los Angeles, CA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=2009d291f1ddd5f6"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Security-101-1",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "hiloaviation",
+   "company": "Hilo Aviation",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Founding Sales Development Representative (Aviation)"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b153af1f9e361c12"
+   ],
+   "latest": "2026-12-29",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "bsasoftware",
+   "company": "BS&A Software",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=170723bb60ebfabb"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.bsasoftware.com",
+   "indeed_company": "https://www.indeed.com/cmp/Bs&A-Software",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-30",
+   "count": 1
+  },
+  {
+   "key": "feathershark",
+   "company": "FeatherShark",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Founding Account Executive, CodeFinal\u00ae"
+   ],
+   "locations": [
+    "Chesterfield, MO, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d89f77a9dbb53a4e"
+   ],
+   "latest": "2026-12-29",
+   "website": "https://www.feathershark.com",
+   "indeed_company": "https://www.indeed.com/cmp/Feathershark",
+   "employees": "11 to 50",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -702,7 +1106,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 3
   },
   {
@@ -729,7 +1133,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 3
   },
   {
@@ -800,7 +1204,7 @@
    "employees": "10,000+",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 2
   },
   {
@@ -824,7 +1228,31 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "count": 2
+  },
+  {
+   "key": "avetta",
+   "company": "Avetta",
+   "first_seen": "2026-12-28",
+   "roles": [
+    "Account Executive, Enterprise SaaS Sales (WEST REGION)"
+   ],
+   "locations": [
+    "Lehi, UT, USA",
+    "Tempe, AZ, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=0cf959e2089623df",
+    "https://www.indeed.com/viewjob?jk=3aa4b33c9720b247"
+   ],
+   "latest": "2026-12-28",
+   "website": "http://www.avetta.com",
+   "indeed_company": "https://www.indeed.com/cmp/Avetta-4",
+   "employees": "501 to 1,000",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-30",
    "count": 2
   },
   {
@@ -846,7 +1274,7 @@
    "employees": "10,000+",
    "industry": "Insurance",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -868,7 +1296,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -890,29 +1318,7 @@
    "employees": "201 to 500",
    "industry": "Internet And Software",
    "remote": true,
-   "last_seen": "2026-12-29",
-   "count": 1
-  },
-  {
-   "key": "avetta",
-   "company": "Avetta",
-   "first_seen": "2026-12-28",
-   "roles": [
-    "Account Executive, Enterprise SaaS Sales (WEST REGION)"
-   ],
-   "locations": [
-    "Lehi, UT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=0cf959e2089623df"
-   ],
-   "latest": "2026-12-28",
-   "website": "http://www.avetta.com",
-   "indeed_company": "https://www.indeed.com/cmp/Avetta-4",
-   "employees": "501 to 1,000",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -934,7 +1340,7 @@
    "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -956,7 +1362,7 @@
    "employees": "501 to 1,000",
    "industry": "Transport And Freight",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -978,7 +1384,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1000,7 +1406,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1022,7 +1428,7 @@
    "employees": "51 to 200",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1066,7 +1472,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1110,7 +1516,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1132,7 +1538,7 @@
    "employees": "",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1154,7 +1560,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1198,7 +1604,7 @@
    "employees": "",
    "industry": "",
    "remote": false,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "count": 1
   },
   {
@@ -1518,30 +1924,6 @@
    "website": "",
    "indeed_company": "https://www.indeed.com/cmp/Ringfree-Communications",
    "employees": "",
-   "industry": "",
-   "remote": true,
-   "last_seen": "2026-12-27",
-   "count": 2
-  },
-  {
-   "key": "precisely",
-   "company": "Precisely",
-   "first_seen": "2026-12-23",
-   "roles": [
-    "Enterprise Account Executive, CX Solutions",
-    "Enterprise Account Executive, Insurance & Healthcare CX"
-   ],
-   "locations": [
-    "Remote, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=063e2e9aec7a4f58",
-    "https://www.indeed.com/viewjob?jk=5beaba985810f90d"
-   ],
-   "latest": "2026-12-24",
-   "website": "http://www.precisely.com",
-   "indeed_company": "https://www.indeed.com/cmp/Precisely-1",
-   "employees": "1,001 to 5,000",
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-27",
@@ -2643,28 +3025,6 @@
    "count": 1
   },
   {
-   "key": "databricks",
-   "company": "Databricks",
-   "first_seen": "2026-12-24",
-   "roles": [
-    "Startup Account Executive"
-   ],
-   "locations": [
-    "San Francisco, CA, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=cc94ccaf4d1171c9"
-   ],
-   "latest": "2026-12-23",
-   "website": "https://www.databricks.com",
-   "indeed_company": "https://www.indeed.com/cmp/Databricks",
-   "employees": "5,001 to 10,000",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-26",
-   "count": 1
-  },
-  {
    "key": "addigy",
    "company": "Addigy",
    "first_seen": "2026-12-24",
@@ -3340,31 +3700,6 @@
    "indeed_company": "https://www.indeed.com/cmp/Klir",
    "employees": "11 to 50",
    "industry": "Internet And Software",
-   "remote": false,
-   "last_seen": "2026-12-25",
-   "count": 2
-  },
-  {
-   "key": "gong",
-   "company": "Gong",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Commercial Account Executive",
-    "Mid-Market Account Executive"
-   ],
-   "locations": [
-    "Chicago, IL, USA",
-    "Salt Lake City, UT, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=d03e77a45fc3ddf3",
-    "https://www.indeed.com/viewjob?jk=4261b8fede747727"
-   ],
-   "latest": "2026-12-22",
-   "website": "https://www.gong.io",
-   "indeed_company": "https://www.indeed.com/cmp/Gong-7",
-   "employees": "1,001 to 5,000",
-   "industry": "",
    "remote": false,
    "last_seen": "2026-12-25",
    "count": 2
@@ -4200,28 +4535,6 @@
    "indeed_company": "https://www.indeed.com/cmp/Twilio",
    "employees": "5,001 to 10,000",
    "industry": "Internet And Software",
-   "remote": true,
-   "last_seen": "2026-12-24",
-   "count": 1
-  },
-  {
-   "key": "navex",
-   "company": "NAVEX",
-   "first_seen": "2026-12-22",
-   "roles": [
-    "Senior Account Executive - Mid Market, Healthcare"
-   ],
-   "locations": [
-    "Remote, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=314727df6e4b374d"
-   ],
-   "latest": "2026-12-21",
-   "website": "https://www.navex.com/en-us/",
-   "indeed_company": "https://www.indeed.com/cmp/Navex-2",
-   "employees": "1,001 to 5,000",
-   "industry": "",
    "remote": true,
    "last_seen": "2026-12-24",
    "count": 1
