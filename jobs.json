@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-31T08:36:58Z",
- "count": 246,
+ "updated": "2026-12-31T20:42:01Z",
+ "count": 253,
  "rows": [
+  {
+   "key": "clera",
+   "company": "CLERA",
+   "first_seen": "2026-12-22",
+   "roles": [
+    "Account Executive",
+    "VP of Sales",
+    "Sales Development Representative",
+    "Commercial Account Executive",
+    "Business Development Representative (BDR)",
+    "Senior Enterprise Account Executive",
+    "Head of Sales",
+    "Enterprise Account Executive"
+   ],
+   "locations": [
+    "San Francisco, CA, USA",
+    "Chicago, IL, USA",
+    "USA",
+    "New York, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
+    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
+    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
+    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
+    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
+    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c",
+    "https://www.indeed.com/viewjob?jk=2d91d60eac1d7ad0",
+    "https://www.indeed.com/viewjob?jk=7e1efe33ed28a900",
+    "https://www.indeed.com/viewjob?jk=7844965d14ff8d93",
+    "https://www.indeed.com/viewjob?jk=2971091fcb0ee72d"
+   ],
+   "latest": "2026-12-31",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-31",
+   "count": 10
+  },
+  {
+   "key": "security101",
+   "company": "Security 101",
+   "first_seen": "2026-12-30",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Los Angeles, CA, USA",
+    "Birmingham, AL, USA",
+    "Kansas City, KS, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=2009d291f1ddd5f6",
+    "https://www.indeed.com/viewjob?jk=0251eaa2f8ec5dae",
+    "https://www.indeed.com/viewjob?jk=110a482c4625491f"
+   ],
+   "latest": "2026-12-31",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Security-101-1",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 3
+  },
   {
    "key": "millarholdings",
    "company": "Millar Holdings",
@@ -25,6 +92,138 @@
    "count": 1
   },
   {
+   "key": "accessoneinc",
+   "company": "Access One, Inc.",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Account Executive"
+   ],
+   "locations": [
+    "Chicago, IL, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=d8df238ac9f7d091"
+   ],
+   "latest": "2026-12-31",
+   "website": "https://www.accessoneinc.com",
+   "indeed_company": "https://www.indeed.com/cmp/Access-One,-Inc.-2",
+   "employees": "51 to 200",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
+   "key": "workday",
+   "company": "Workday",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Regional Sales Director, Medium Enterprise"
+   ],
+   "locations": [
+    "Atlanta, GA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=129b45ab7143f19f"
+   ],
+   "latest": "2026-12-31",
+   "website": "http://www.workday.com/careers",
+   "indeed_company": "https://www.indeed.com/cmp/Workday",
+   "employees": "10,000+",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
+   "key": "qblvdh",
+   "company": "QBLVDH",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Director of Sales and Business Development"
+   ],
+   "locations": [
+    "Manhattan, NY, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=75727bf93965245b"
+   ],
+   "latest": "2026-12-31",
+   "website": "",
+   "indeed_company": "",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
+   "key": "socialnewsdesk",
+   "company": "Social News Desk",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Account Executive, CivAll"
+   ],
+   "locations": [
+    "USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=c555c5db9a0323ed"
+   ],
+   "latest": "2026-12-31",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Social-News-Desk",
+   "employees": "",
+   "industry": "",
+   "remote": true,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
+   "key": "axxessnetworks",
+   "company": "Axxess Networks",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Sales Development Representative"
+   ],
+   "locations": [
+    "Philadelphia, PA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b6db32f10cb8b641"
+   ],
+   "latest": "2026-12-31",
+   "website": "http://axxessnetworks.com/",
+   "indeed_company": "https://www.indeed.com/cmp/Axxess-Networks",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
+   "key": "longofchattanoogaautomall",
+   "company": "Long of Chattanooga AutoMall",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "Business Development Representative"
+   ],
+   "locations": [
+    "Chattanooga, TN, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=b73c0f89c0058d9d"
+   ],
+   "latest": "2026-12-31",
+   "website": "",
+   "indeed_company": "https://www.indeed.com/cmp/Long-of-Chattanooga-Automall",
+   "employees": "",
+   "industry": "",
+   "remote": false,
+   "last_seen": "2026-12-31",
+   "count": 1
+  },
+  {
    "key": "asana",
    "company": "Asana",
    "first_seen": "2026-12-22",
@@ -40,7 +239,8 @@
     "Remote, USA",
     "New York, NY, USA",
     "Chicago, IL, USA",
-    "Washington, DC, USA"
+    "Washington, DC, USA",
+    "San Francisco, CA, USA"
    ],
    "jobs": [
     "https://www.indeed.com/viewjob?jk=6d4bdf29baa500b7",
@@ -51,7 +251,8 @@
     "https://www.indeed.com/viewjob?jk=419a8d714f380e5c",
     "https://www.indeed.com/viewjob?jk=97e3237bbf6941b6",
     "https://www.indeed.com/viewjob?jk=87042e5f21f504b9",
-    "https://www.indeed.com/viewjob?jk=88b6a6df5f93536d"
+    "https://www.indeed.com/viewjob?jk=88b6a6df5f93536d",
+    "https://www.indeed.com/viewjob?jk=0c65894bd87eb8a7"
    ],
    "latest": "2026-12-30",
    "website": "https://asana.com/jobs",
@@ -60,7 +261,7 @@
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-31",
-   "count": 9
+   "count": 10
   },
   {
    "key": "gartner",
@@ -254,7 +455,7 @@
    "employees": "501 to 1,000",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "count": 2
   },
   {
@@ -328,6 +529,30 @@
    "employees": "5,001 to 10,000",
    "industry": "",
    "remote": true,
+   "last_seen": "2026-12-31",
+   "count": 2
+  },
+  {
+   "key": "perk",
+   "company": "Perk",
+   "first_seen": "2026-12-31",
+   "roles": [
+    "SMB Account Executive - US"
+   ],
+   "locations": [
+    "Chicago, IL, USA",
+    "Boston, MA, USA"
+   ],
+   "jobs": [
+    "https://www.indeed.com/viewjob?jk=60a163d26e05cb70",
+    "https://www.indeed.com/viewjob?jk=3f9db9bf89ed24ac"
+   ],
+   "latest": "2026-12-30",
+   "website": "http://www.travelperk.com",
+   "indeed_company": "https://www.indeed.com/cmp/Perk-9",
+   "employees": "1,001 to 5,000",
+   "industry": "",
+   "remote": false,
    "last_seen": "2026-12-31",
    "count": 2
   },
@@ -706,28 +931,6 @@
    "count": 1
   },
   {
-   "key": "perk",
-   "company": "Perk",
-   "first_seen": "2026-12-31",
-   "roles": [
-    "SMB Account Executive - US"
-   ],
-   "locations": [
-    "Chicago, IL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=60a163d26e05cb70"
-   ],
-   "latest": "2026-12-30",
-   "website": "http://www.travelperk.com",
-   "indeed_company": "https://www.indeed.com/cmp/Perk-9",
-   "employees": "1,001 to 5,000",
-   "industry": "",
-   "remote": false,
-   "last_seen": "2026-12-31",
-   "count": 1
-  },
-  {
    "key": "avepoint",
    "company": "AvePoint",
    "first_seen": "2026-12-31",
@@ -882,45 +1085,26 @@
    "count": 1
   },
   {
-   "key": "clera",
-   "company": "CLERA",
-   "first_seen": "2026-12-22",
+   "key": "telusagricultureconsumergoods",
+   "company": "TELUS Agriculture & Consumer Goods",
+   "first_seen": "2026-12-31",
    "roles": [
-    "Account Executive",
-    "VP of Sales",
-    "Sales Development Representative",
-    "Commercial Account Executive",
-    "Business Development Representative (BDR)",
-    "Senior Enterprise Account Executive",
-    "Head of Sales",
-    "Enterprise Account Executive"
+    "Account Executive, Trade Promotion Management/Optimization (TPM/TPO)"
    ],
    "locations": [
-    "San Francisco, CA, USA",
-    "Chicago, IL, USA",
-    "USA",
-    "New York, NY, USA"
+    "USA"
    ],
    "jobs": [
-    "https://www.indeed.com/viewjob?jk=9984694eb86589ad",
-    "https://www.indeed.com/viewjob?jk=48ca1a070250ba81",
-    "https://www.indeed.com/viewjob?jk=fd0007f08bea6f67",
-    "https://www.indeed.com/viewjob?jk=949eef813f8398b6",
-    "https://www.indeed.com/viewjob?jk=b15cf5017206d34d",
-    "https://www.indeed.com/viewjob?jk=728170383fb08b31",
-    "https://www.indeed.com/viewjob?jk=2d494e9067cf6a5c",
-    "https://www.indeed.com/viewjob?jk=2d91d60eac1d7ad0",
-    "https://www.indeed.com/viewjob?jk=7e1efe33ed28a900",
-    "https://www.indeed.com/viewjob?jk=7844965d14ff8d93"
+    "https://www.indeed.com/viewjob?jk=2703d99ebd7ff9f3"
    ],
-   "latest": "2026-12-29",
+   "latest": "2026-12-30",
    "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Clera",
+   "indeed_company": "https://www.indeed.com/cmp/Telus-Agriculture-&-Consumer-Goods",
    "employees": "",
    "industry": "",
    "remote": true,
    "last_seen": "2026-12-31",
-   "count": 10
+   "count": 1
   },
   {
    "key": "genesys",
@@ -1062,8 +1246,8 @@
    ],
    "latest": "2026-12-29",
    "website": "http://www.rippling.com",
-   "indeed_company": "https://www.indeed.com/cmp/Rippling",
-   "employees": "1",
+   "indeed_company": "https://www.indeed.com/cmp/Rippling-9",
+   "employees": "51 to 200",
    "industry": "",
    "remote": false,
    "last_seen": "2026-12-31",
@@ -1192,30 +1376,6 @@
    "employees": "201 to 500",
    "industry": "Insurance",
    "remote": true,
-   "last_seen": "2026-12-31",
-   "count": 2
-  },
-  {
-   "key": "security101",
-   "company": "Security 101",
-   "first_seen": "2026-12-30",
-   "roles": [
-    "Account Executive"
-   ],
-   "locations": [
-    "Los Angeles, CA, USA",
-    "Birmingham, AL, USA"
-   ],
-   "jobs": [
-    "https://www.indeed.com/viewjob?jk=2009d291f1ddd5f6",
-    "https://www.indeed.com/viewjob?jk=0251eaa2f8ec5dae"
-   ],
-   "latest": "2026-12-29",
-   "website": "",
-   "indeed_company": "https://www.indeed.com/cmp/Security-101-1",
-   "employees": "",
-   "industry": "",
-   "remote": false,
    "last_seen": "2026-12-31",
    "count": 2
   },
@@ -1549,7 +1709,7 @@
    "employees": "11 to 50",
    "industry": "",
    "remote": true,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "count": 1
   },
   {
